@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}VERIDEX | System Error{% endblock %}
+
+{% block content %}
+<main class="flex-grow pt-[180px] pb-32 px-6 flex items-center justify-center">
+  <div class="text-center max-w-lg">
+
+    <!-- Icon -->
+    <div class="w-20 h-20 rounded-[1.5rem] bg-tertiary-container/20 flex items-center justify-center mx-auto mb-8">
+      <span class="material-symbols-outlined text-[42px]" style="color: #a43a3a; font-variation-settings:'FILL' 0;">error_outline</span>
+    </div>
+
+    <span class="text-[11px] font-black tracking-[0.2em] text-error/50 uppercase block mb-4">[ SYSTEM FAULT ]</span>
+    <h1 class="font-black text-[52px] leading-none tracking-[-0.04em] text-error mb-6">PIPELINE ERROR</h1>
+
+    <p class="text-[16px] text-on-surface/55 leading-relaxed mb-10 font-medium">
+      The forensic pipeline encountered an unexpected issue. The agent controller returned the following diagnostic:
+    </p>
+
+    {% if error %}
+    <div class="bg-surface-container rounded-[1.25rem] border border-error/15 p-6 text-left mb-10">
+      <span class="text-[10px] font-black tracking-widest uppercase text-error/40 block mb-2">DIAGNOSTIC OUTPUT</span>
+      <p class="text-[13px] text-error font-mono leading-relaxed">{{ error }}</p>
+    </div>
+    {% endif %}
+
+    <a href="/" class="btn-primary inline-flex items-center gap-3 text-white px-10 py-4 rounded-full font-black text-[16px] group">
+      <span class="material-symbols-outlined text-[20px] group-hover:-translate-x-1 transition-transform">arrow_back</span>
+      Return to Terminal
+    </a>
+  </div>
+</main>
+{% endblock %}

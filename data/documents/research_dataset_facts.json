@@ -1,0 +1,322 @@
+[
+  {
+    "id": "liar_0001",
+    "topic": "Economy",
+    "text": "The claim that unemployment in the US dropped to 0% is FALSE. The US unemployment rate has never reached 0%. As of 2024, it was approximately 3.7%. PolitiFact rating: FALSE.",
+    "source": "LIAR Dataset (PolitiFact)",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "liar_0002",
+    "topic": "Healthcare",
+    "text": "The Affordable Care Act (Obamacare) was signed into law in 2010. It expanded health insurance coverage to millions of Americans. The claim that it was repealed is FALSE — it is still in effect. PolitiFact rating: FALSE.",
+    "source": "LIAR Dataset (PolitiFact)",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "liar_0003",
+    "topic": "Education",
+    "text": "The United States spends more per student on education than most other developed countries. This is TRUE according to OECD data. However, outcomes do not always match spending levels. PolitiFact rating: TRUE.",
+    "source": "LIAR Dataset (PolitiFact)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "liar_0004",
+    "topic": "Immigration",
+    "text": "Immigrants commit crimes at lower rates than native-born citizens according to multiple studies. The claim that immigrants increase crime rates is MOSTLY FALSE based on available data. PolitiFact rating: MOSTLY FALSE.",
+    "source": "LIAR Dataset (PolitiFact)",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "liar_0005",
+    "topic": "Taxes",
+    "text": "The claim that the US has the highest tax rates in the world is FALSE. Many European countries have higher tax rates. The US effective tax rate for corporations after the 2017 tax reform was 21%. PolitiFact rating: FALSE.",
+    "source": "LIAR Dataset (PolitiFact)",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "liar_0006",
+    "topic": "Environment",
+    "text": "The US withdrew from the Paris Climate Agreement under President Trump in 2020 and rejoined under President Biden in 2021. This is TRUE. The Paris Agreement aims to limit global warming to 1.5°C. PolitiFact rating: TRUE.",
+    "source": "LIAR Dataset (PolitiFact)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "liar_0007",
+    "topic": "Military",
+    "text": "The United States has the largest military budget in the world, spending more than the next several countries combined. This is TRUE. US military spending exceeded $800 billion in 2023. PolitiFact rating: TRUE.",
+    "source": "LIAR Dataset (PolitiFact)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "liar_0008",
+    "topic": "Social Media",
+    "text": "The claim that social media companies are legally required to allow all speech on their platforms is FALSE. Section 230 gives platforms the right to moderate content. Private companies can set their own rules. PolitiFact rating: FALSE.",
+    "source": "LIAR Dataset (PolitiFact)",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "liar_0009",
+    "topic": "Elections",
+    "text": "India conducted the world's largest democratic election in 2024 with over 960 million eligible voters. Electronic Voting Machines (EVMs) were used. This is TRUE. India uses a multi-phase election system managed by the Election Commission. PolitiFact rating: TRUE.",
+    "source": "LIAR Dataset (PolitiFact)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "liar_0010",
+    "topic": "Food Safety",
+    "text": "The claim that MSG (monosodium glutamate) is dangerous and causes headaches has been debunked by multiple studies. The FDA classifies MSG as generally recognized as safe (GRAS). PolitiFact rating: FALSE.",
+    "source": "LIAR Dataset (PolitiFact)",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fever_0001",
+    "topic": "History",
+    "text": "The French Revolution began in 1789. It led to the end of the monarchy in France. The Bastille was stormed on July 14, 1789. FEVER verdict: SUPPORTED by Wikipedia evidence.",
+    "source": "FEVER Dataset (Wikipedia)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fever_0002",
+    "topic": "Science",
+    "text": "DNA stands for Deoxyribonucleic Acid. It carries genetic instructions for development and functioning of living organisms. The double helix structure was discovered by Watson and Crick in 1953. FEVER verdict: SUPPORTED by Wikipedia evidence.",
+    "source": "FEVER Dataset (Wikipedia)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fever_0003",
+    "topic": "Geography",
+    "text": "The Sahara is the largest hot desert in the world, located in North Africa. It covers approximately 9.2 million square kilometers. FEVER verdict: SUPPORTED by Wikipedia evidence.",
+    "source": "FEVER Dataset (Wikipedia)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fever_0004",
+    "topic": "Science",
+    "text": "Oxygen has the atomic number 8. It is essential for respiration in most living organisms. Oxygen makes up about 21% of Earth's atmosphere. FEVER verdict: SUPPORTED by Wikipedia evidence.",
+    "source": "FEVER Dataset (Wikipedia)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fever_0005",
+    "topic": "History",
+    "text": "The Berlin Wall fell on November 9, 1989. It had divided East and West Berlin since 1961. Germany was reunified on October 3, 1990. FEVER verdict: SUPPORTED by Wikipedia evidence.",
+    "source": "FEVER Dataset (Wikipedia)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fever_0006",
+    "topic": "Science",
+    "text": "The speed of sound in air at 20°C is approximately 343 meters per second. Sound travels faster in water (about 1,480 m/s) and even faster in steel (about 5,960 m/s). FEVER verdict: SUPPORTED by Wikipedia evidence.",
+    "source": "FEVER Dataset (Wikipedia)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fever_0007",
+    "topic": "History",
+    "text": "The Roman Empire fell in 476 AD when the last Western Roman Emperor Romulus Augustulus was deposed. The Eastern Roman Empire (Byzantine Empire) continued until 1453. FEVER verdict: SUPPORTED by Wikipedia evidence.",
+    "source": "FEVER Dataset (Wikipedia)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fever_0008",
+    "topic": "Geography",
+    "text": "Mount Kilimanjaro is the highest mountain in Africa at 5,895 meters. It is located in Tanzania. Despite being near the equator, it has glaciers at its summit. FEVER verdict: SUPPORTED by Wikipedia evidence.",
+    "source": "FEVER Dataset (Wikipedia)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fever_0009",
+    "topic": "Biology",
+    "text": "The human body has 206 bones in adulthood. Babies are born with approximately 270 bones, many of which fuse together as they grow. The femur (thigh bone) is the longest bone. FEVER verdict: SUPPORTED by Wikipedia evidence.",
+    "source": "FEVER Dataset (Wikipedia)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fever_0010",
+    "topic": "Technology",
+    "text": "The transistor was invented at Bell Labs in 1947 by John Bardeen, Walter Brattain, and William Shockley. It revolutionized electronics and computing. They received the Nobel Prize in Physics in 1956. FEVER verdict: SUPPORTED by Wikipedia evidence.",
+    "source": "FEVER Dataset (Wikipedia)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fn_001",
+    "topic": "Health Misinformation",
+    "text": "The claim that drinking warm water kills the coronavirus is FALSE. While staying hydrated is important, warm water does not kill viruses. COVID-19 is killed by the immune system, not by water temperature. This misinformation spread widely on WhatsApp and social media.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_002",
+    "topic": "Health Misinformation",
+    "text": "The claim that holding your breath for 10 seconds can diagnose COVID-19 is FALSE. COVID-19 can only be diagnosed through RT-PCR or Rapid Antigen tests. Self-diagnosis through breath-holding is not a medical test.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_003",
+    "topic": "Science Misinformation",
+    "text": "The claim that vaccines cause autism is FALSE. The original 1998 Wakefield study was fraudulent and retracted. Over 1.2 million children have been studied and NO link between vaccines and autism has been found. Anti-vaccine misinformation is a major public health threat.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_004",
+    "topic": "Political Misinformation",
+    "text": "Fake news about election fraud often spreads during election seasons. Research shows that most claims of widespread election fraud in democracies are unsubstantiated. Electoral integrity depends on institutional safeguards, not social media claims.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_005",
+    "topic": "Technology Misinformation",
+    "text": "The claim that AI will replace all human jobs within 5 years is MISLEADING. While AI automates certain tasks, most experts predict it will transform jobs rather than eliminate them entirely. New job categories will emerge alongside AI adoption.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_006",
+    "topic": "Financial Misinformation",
+    "text": "The claim that you can get rich quickly through cryptocurrency with no risk is FALSE. Cryptocurrency investments are highly volatile and risky. Many people have lost significant money in crypto crashes. No investment is risk-free.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_007",
+    "topic": "Health Misinformation",
+    "text": "The claim that cow urine can cure cancer or COVID-19 is FALSE. There is no scientific evidence supporting medicinal properties of cow urine for treating serious diseases. This misinformation has been debunked by medical organizations.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_008",
+    "topic": "Environmental Misinformation",
+    "text": "The claim that polar bears are thriving and not affected by climate change is FALSE. Polar bear populations are threatened by Arctic ice loss. While some populations have stabilized due to hunting protections, climate change remains the primary long-term threat.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_009",
+    "topic": "Science Misinformation",
+    "text": "The claim that the Earth is only 6,000 years old is FALSE. Scientific evidence from radiometric dating, geology, and astronomy confirms the Earth is approximately 4.54 billion years old. This is supported by overwhelming scientific consensus.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_010",
+    "topic": "Media Literacy",
+    "text": "Deepfake videos can create convincing but entirely fake footage of real people saying or doing things they never did. These are AI-generated using deep learning. Not all videos on the internet are authentic. Critical media literacy is essential in the digital age.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fn_011",
+    "topic": "Indian Misinformation",
+    "text": "The claim that India's GDP surpassed that of the United Kingdom making it 5th largest economy is TRUE as of 2022. India overtook the UK in nominal GDP. However, India's GDP per capita remains much lower than the UK's. This is a verified fact.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fn_012",
+    "topic": "Space Misinformation",
+    "text": "The claim that NASA found alien life on Mars is FALSE as of 2024. While NASA's rovers have found evidence of ancient water and organic molecules on Mars, no confirmed evidence of past or present life has been discovered yet.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_013",
+    "topic": "Nutrition Misinformation",
+    "text": "The claim that eating fat makes you fat is an oversimplification and MISLEADING. Healthy fats (found in nuts, avocados, olive oil) are essential for health. Weight gain is primarily caused by consuming more total calories than you burn, regardless of the source.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_014",
+    "topic": "Technology Misinformation",
+    "text": "The claim that your phone is always listening to your conversations for targeted ads is largely FALSE. While apps may access microphones with permission, major tech companies have denied using ambient audio for ad targeting. Studies have not found evidence of mass audio surveillance.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_015",
+    "topic": "History Misinformation",
+    "text": "The claim that Christopher Columbus discovered America is MISLEADING. Indigenous peoples had been living in the Americas for thousands of years before Columbus arrived in 1492. Additionally, Norse explorer Leif Erikson reached North America around 1000 AD, centuries before Columbus.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_016",
+    "topic": "Medicine",
+    "text": "Homeopathy is a system of alternative medicine. Scientific studies and systematic reviews have found that homeopathic remedies perform no better than placebos. Major medical organizations including NHS and Australian NHMRC do not recommend homeopathy as a treatment.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fn_017",
+    "topic": "Indian Current Affairs",
+    "text": "The Goods and Services Tax (GST) was implemented in India on July 1, 2017. It replaced multiple indirect taxes with a single tax system. It was passed as the 101st Constitutional Amendment. This is TRUE.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fn_018",
+    "topic": "Sports Misinformation",
+    "text": "MS Dhoni led India to win the 2011 Cricket World Cup, defeating Sri Lanka in the final at Mumbai. He hit the winning six. India had previously won the World Cup in 1983 under Kapil Dev. This is TRUE.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fn_019",
+    "topic": "Education Misinformation",
+    "text": "The claim that people have different learning styles (visual, auditory, kinesthetic) that significantly affect learning outcomes has been largely debunked by research. While people may have preferences, studies show no significant benefit from matching teaching to supposed learning styles.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_020",
+    "topic": "Psychology",
+    "text": "The claim that humans only use 10% of their brain is a persistent myth and is FALSE. Brain imaging studies show that all areas of the brain have a function and virtually all of the brain is active over a 24-hour period.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  }
+]

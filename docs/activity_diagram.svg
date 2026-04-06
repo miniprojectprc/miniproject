@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" font-family="Arial, 'Helvetica Neue', sans-serif">
+  <defs><marker id="arr" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#334155"/></marker></defs>
+  <rect width="1000" height="1000" fill="#FFFFFF"/>
+  <text x="500" y="40" font-size="20" font-weight="bold" fill="#0F172A" text-anchor="middle">VERIDEX — Activity Diagram (Fact-Checking Pipeline)</text>
+
+  <!-- Start -->
+  <circle cx="500" cy="80" r="14" fill="#0F172A"/>
+  <line x1="500" y1="94" x2="500" y2="114" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- A1: Receive Input -->
+  <rect x="390" y="120" width="220" height="40" rx="18" fill="#E0F2FE" stroke="#0284C7" stroke-width="2"/>
+  <text x="500" y="145" font-size="13" fill="#0F172A" text-anchor="middle">Receive User Input</text>
+  <line x1="500" y1="160" x2="500" y2="184" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Decision: Text or Image? (Y=200) -->
+  <polygon points="500,190 560,210 500,230 440,210" fill="#F1F5F9" stroke="#1E293B" stroke-width="2"/>
+  <text x="500" y="214" font-size="10" fill="#0F172A" text-anchor="middle">Text/Image?</text>
+
+  <!-- PATH 1: Text -->
+  <path d="M 440 210 L 350 210 L 350 234" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="390" y="200" font-size="10" fill="#64748B">[text input]</text>
+  <rect x="290" y="240" width="120" height="40" rx="16" fill="#F1F5F9" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="350" y="265" font-size="11" fill="#0F172A" text-anchor="middle">Use Raw Text</text>
+
+  <!-- PATH 2: Image -->
+  <path d="M 560 210 L 650 210 L 650 234" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="610" y="200" font-size="10" fill="#64748B">[image upload]</text>
+  <rect x="570" y="240" width="160" height="40" rx="16" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.5"/>
+  <text x="650" y="265" font-size="11" fill="#0F172A" text-anchor="middle">OCR (Vision Pipeline)</text>
+
+  <!-- Merge paths and go to Extract Claims -->
+  <path d="M 350 280 L 350 310 L 500 310 L 500 334" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M 650 280 L 650 310 L 500 310 L 500 334" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <!-- A2: Extract Claims (Y=340) -->
+  <rect x="380" y="340" width="240" height="40" rx="18" fill="#FFF7ED" stroke="#EA580C" stroke-width="2"/>
+  <text x="500" y="365" font-size="13" fill="#0F172A" text-anchor="middle">Extract Claims (LLM)</text>
+  <line x1="500" y1="380" x2="500" y2="404" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Decision: Claims found? (Y=420) -->
+  <polygon points="500,410 560,430 500,450 440,430" fill="#F1F5F9" stroke="#1E293B" stroke-width="2"/>
+  <text x="500" y="434" font-size="10" fill="#0F172A" text-anchor="middle">Claims found?</text>
+
+  <!-- NO path to UNCERTAIN -->
+  <path d="M 560 430 L 800 430 L 800 454" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="610" y="420" font-size="10" fill="#64748B">[no/empty]</text>
+  
+  <rect x="730" y="460" width="140" height="40" rx="18" fill="#FFF1F2" stroke="#E11D48" stroke-width="1.5"/>
+  <text x="800" y="485" font-size="11" fill="#E11D48" text-anchor="middle">Set Verdict: UNCERTAIN</text>
+  <!-- Drop to Bottom Merge -->
+  <path d="M 800 500 L 800 900 L 500 900 L 500 944" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- YES path continues down -->
+  <line x1="500" y1="450" x2="500" y2="474" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="515" y="465" font-size="10" fill="#64748B">[yes]</text>
+
+  <!-- Fork: Per Claim Loop (Y=480) -->
+  <rect x="350" y="480" width="300" height="6" fill="#0F172A"/>
+  <text x="400" y="470" font-size="10" font-weight="bold" fill="#0F172A">FOR EACH CLAIM</text>
+  <line x1="500" y1="486" x2="500" y2="514" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- A3: Retrieve Evidence (Y=520) -->
+  <rect x="360" y="520" width="280" height="40" rx="18" fill="#F0FDF4" stroke="#16A34A" stroke-width="2"/>
+  <text x="500" y="545" font-size="13" fill="#0F172A" text-anchor="middle">Retrieve Evidence (Parallel)</text>
+  <line x1="500" y1="560" x2="500" y2="584" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Fork: Parallel APIs (Y=590) -->
+  <rect x="300" y="590" width="400" height="6" fill="#16A34A"/>
+  
+  <line x1="350" y1="596" x2="350" y2="614" stroke="#16A34A" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="290" y="620" width="120" height="30" rx="14" fill="#DCFCE7" stroke="#166534" stroke-width="1.5"/>
+  <text x="350" y="640" font-size="11" fill="#14532D" text-anchor="middle">RAG (FAISS) Search</text>
+
+  <line x1="500" y1="596" x2="500" y2="614" stroke="#16A34A" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="440" y="620" width="120" height="30" rx="14" fill="#DCFCE7" stroke="#166534" stroke-width="1.5"/>
+  <text x="500" y="640" font-size="11" fill="#14532D" text-anchor="middle">Wikipedia Search</text>
+
+  <line x1="650" y1="596" x2="650" y2="614" stroke="#16A34A" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="590" y="620" width="120" height="30" rx="14" fill="#DCFCE7" stroke="#166534" stroke-width="1.5"/>
+  <text x="650" y="640" font-size="11" fill="#14532D" text-anchor="middle">NewsAPI Search</text>
+
+  <!-- Join parallel search (Y=680) -->
+  <line x1="350" y1="650" x2="350" y2="674" stroke="#16A34A" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="500" y1="650" x2="500" y2="674" stroke="#16A34A" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="650" y1="650" x2="650" y2="674" stroke="#16A34A" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="300" y="680" width="400" height="6" fill="#16A34A"/>
+
+  <line x1="500" y1="686" x2="500" y2="714" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- A4: Debate Verify (Y=720) -->
+  <rect x="350" y="720" width="300" height="40" rx="18" fill="#FFF1F2" stroke="#E11D48" stroke-width="2"/>
+  <text x="500" y="745" font-size="13" fill="#0F172A" text-anchor="middle">Debate-Lite Verification (Adv vs Skep)</text>
+  <line x1="500" y1="760" x2="500" y2="774" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- A5: Safety Net (Y=780) -->
+  <rect x="375" y="780" width="250" height="30" rx="15" fill="#FFF1F2" stroke="#E11D48" stroke-width="1.5"/>
+  <text x="500" y="800" font-size="11" fill="#0F172A" text-anchor="middle">_safety_net Override Filter</text>
+  <line x1="500" y1="810" x2="500" y2="824" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Join: End Loop (Y=830) -->
+  <rect x="350" y="830" width="300" height="6" fill="#0F172A"/>
+  <line x1="500" y1="836" x2="500" y2="854" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- A6: Final Decision (Y=860) -->
+  <rect x="360" y="860" width="280" height="40" rx="18" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
+  <text x="500" y="885" font-size="13" fill="#0F172A" text-anchor="middle">Consolidate Verdicts (Majority Vote)</text>
+  
+  <line x1="500" y1="900" x2="500" y2="944" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Final Node (Y=950) -->
+  <circle cx="500" cy="950" r="12" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/>
+  <circle cx="500" cy="950" r="7" fill="#0F172A"/>
+  
+</svg>

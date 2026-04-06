@@ -1,0 +1,242 @@
+[
+  {
+    "id": "fact_001",
+    "topic": "Tesla",
+    "text": "Tesla, Inc. was founded in July 2003 by Martin Eberhard and Marc Tarpenning. Elon Musk joined Tesla in 2004 as chairman of the board and led the Series A funding round. Musk became CEO in 2008. The claim that Elon Musk founded Tesla is FALSE.",
+    "source": "Company Records, SEC Filings",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fact_002",
+    "topic": "COVID-19 Pandemic",
+    "text": "The World Health Organization (WHO) declared COVID-19 a pandemic on March 11, 2020. The disease is caused by the SARS-CoV-2 virus and was first identified in Wuhan, China in December 2019. This is a verified TRUE fact.",
+    "source": "WHO Official Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_003",
+    "topic": "Chandrayaan-3",
+    "text": "Chandrayaan-3 was launched by ISRO on July 14, 2023. It successfully landed on the Moon's south pole on August 23, 2023, making India the fourth country to land on the Moon and the first to land near the lunar south pole. This is TRUE.",
+    "source": "ISRO Official",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_004",
+    "topic": "FIFA World Cup 2022",
+    "text": "Argentina won the 2022 FIFA World Cup held in Qatar. They defeated France in the final on December 18, 2022. The match ended 3-3 after extra time, with Argentina winning 4-2 on penalties. Lionel Messi won the Golden Ball award. This is TRUE.",
+    "source": "FIFA Official",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_005",
+    "topic": "Moon Landing",
+    "text": "The first Moon landing was achieved by NASA's Apollo 11 mission on July 20, 1969. Neil Armstrong was the first human to walk on the Moon, followed by Buzz Aldrin. The Moon landing was NOT fake - it is one of humanity's greatest achievements verified by multiple independent sources worldwide.",
+    "source": "NASA Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_006",
+    "topic": "Flat Earth",
+    "text": "The claim that Earth is flat is FALSE. Earth is the third planet from the Sun and has a spherical shape (oblate spheroid). This has been proven by satellite imagery, physics, and centuries of scientific observation. The circumference at the equator is approximately 40,075 kilometers.",
+    "source": "NASA, Scientific Consensus",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fact_007",
+    "topic": "COVID Vaccine Microchips",
+    "text": "The claim that COVID-19 vaccines contain microchips is FALSE. COVID-19 vaccines do not contain microchips or tracking devices. The vaccines contain mRNA or viral vector technology to teach the immune system to fight the virus. This conspiracy theory has been thoroughly debunked.",
+    "source": "CDC, WHO, FDA",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fact_008",
+    "topic": "5G COVID",
+    "text": "The claim that 5G networks cause COVID-19 is FALSE. COVID-19 is caused by a virus that spreads through respiratory droplets. 5G is a telecommunications technology that uses radio waves, which cannot transmit viruses. There is no scientific connection between 5G and any disease.",
+    "source": "WHO, Scientific Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fact_009",
+    "topic": "Climate Change",
+    "text": "Climate change is real and primarily caused by human activities, particularly the burning of fossil fuels. This is TRUE and supported by 97% of climate scientists. The global average temperature has risen by approximately 1.1 degrees Celsius since pre-industrial times.",
+    "source": "IPCC, NASA, NOAA",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_010",
+    "topic": "Great Wall Visibility",
+    "text": "The claim that the Great Wall of China is visible from space with naked eye is FALSE. The wall is only about 5-8 meters wide, which is too narrow to be seen from orbit. This myth has been debunked by astronauts including Chinese astronaut Yang Liwei.",
+    "source": "NASA, Astronaut Testimonies",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fact_011",
+    "topic": "10 Percent Brain",
+    "text": "The claim that humans only use 10% of their brain is FALSE. Humans use 100% of their brain. Brain imaging studies show that all areas of the brain have a function and are active at different times. No brain region is completely inactive.",
+    "source": "Neuroscience Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fact_012",
+    "topic": "India Independence",
+    "text": "India gained independence from British rule on August 15, 1947. This is TRUE. Jawaharlal Nehru became the first Prime Minister of India. The Indian Independence Act 1947 was passed by the British Parliament.",
+    "source": "Historical Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_013",
+    "topic": "Twitter X Acquisition",
+    "text": "Elon Musk acquired Twitter in October 2022 for approximately $44 billion. This is TRUE. He rebranded the platform to 'X' in July 2023. Twitter was originally founded by Jack Dorsey, Noah Glass, Biz Stone, and Evan Williams in 2006.",
+    "source": "SEC Filings, News Reports",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_014",
+    "topic": "ChatGPT OpenAI",
+    "text": "ChatGPT was released by OpenAI on November 30, 2022. This is TRUE. OpenAI was founded in 2015 by Sam Altman, Elon Musk, and others. GPT-4 was released in March 2023.",
+    "source": "OpenAI Official",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_015",
+    "topic": "Mount Everest",
+    "text": "Mount Everest is the highest mountain on Earth, with a peak at 8,848.86 meters above sea level. This is TRUE. It is located in the Himalayas on the border between Nepal and Tibet. The first confirmed summit was by Edmund Hillary and Tenzing Norgay on May 29, 1953.",
+    "source": "Geographic Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_016",
+    "topic": "Apple iPhone",
+    "text": "The first iPhone was released by Apple on June 29, 2007. This is TRUE. Steve Jobs announced it on January 9, 2007. The claim that Apple invented the smartphone is partially true - while smartphones existed before, iPhone revolutionized the industry.",
+    "source": "Apple Official",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_017",
+    "topic": "Water Fluoridation",
+    "text": "Water fluoridation is the practice of adding fluoride to public water supplies to reduce tooth decay. This is a verified public health measure supported by WHO, CDC, and dental associations worldwide. Claims that fluoride is a mind control agent are FALSE conspiracy theories.",
+    "source": "CDC, WHO, Dental Associations",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_018",
+    "topic": "GMO Safety",
+    "text": "Genetically modified organisms (GMOs) approved for consumption are safe according to scientific consensus. This is TRUE. Major scientific organizations including WHO, FDA, and National Academy of Sciences have concluded that approved GMO foods are safe to eat.",
+    "source": "WHO, FDA, Scientific Consensus",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_019",
+    "topic": "Moon Landing Hoax",
+    "text": "The claim that the Moon landing was faked is FALSE. The Apollo 11 Moon landing on July 20, 1969 was real and well-documented. Retroreflectors left on the Moon can still be used by scientists today. Multiple independent sources including the Soviet Union confirmed the landing.",
+    "source": "NASA, Independent Verification",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fact_020",
+    "topic": "Drinking Bleach COVID",
+    "text": "The claim that drinking bleach can cure COVID-19 is EXTREMELY FALSE and DANGEROUS. Ingesting bleach can cause severe burns, organ damage, and death. There is no evidence that bleach has any benefit against COVID-19 or any other illness when consumed.",
+    "source": "FDA, Poison Control, Medical Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fact_021",
+    "topic": "Bill Gates Microchips",
+    "text": "The claim that Bill Gates wants to implant microchips in people through vaccines is FALSE. This is a debunked conspiracy theory. Bill Gates and the Gates Foundation have funded vaccine research but have never proposed or supported microchip implantation.",
+    "source": "Fact-Checkers, Gates Foundation",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fact_022",
+    "topic": "Sachin Tendulkar",
+    "text": "Sachin Tendulkar is the highest run-scorer in international cricket history with 34,357 runs. This is TRUE. He played for India from 1989 to 2013. He holds the record for most centuries (100) in international cricket.",
+    "source": "ICC Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_023",
+    "topic": "Virat Kohli",
+    "text": "Virat Kohli is one of the greatest batsmen in cricket history. He has scored over 25,000 runs in international cricket. He was captain of the Indian cricket team. He is known for his aggressive batting style and fitness.",
+    "source": "ICC Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_024",
+    "topic": "Indian Elections",
+    "text": "India has the largest democracy in the world with over 900 million eligible voters. General elections are held every 5 years. The Election Commission of India is responsible for conducting elections. Electronic Voting Machines (EVMs) are used in Indian elections.",
+    "source": "Election Commission of India",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_025",
+    "topic": "Bitcoin",
+    "text": "Bitcoin was created in 2009 by an anonymous person or group using the pseudonym Satoshi Nakamoto. This is TRUE. Bitcoin is a decentralized cryptocurrency. The claim that Bitcoin is backed by physical gold is FALSE - Bitcoin has no physical backing.",
+    "source": "Blockchain Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_026",
+    "topic": "Facebook Meta",
+    "text": "Facebook was founded by Mark Zuckerberg in 2004. This is TRUE. The company rebranded to Meta in October 2021. Facebook acquired Instagram in 2012 and WhatsApp in 2014.",
+    "source": "SEC Filings, Company Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_027",
+    "topic": "Google Founded",
+    "text": "Google was founded by Larry Page and Sergey Brin in 1998 while they were PhD students at Stanford University. This is TRUE. The company went public in 2004. Google became a subsidiary of Alphabet Inc. in 2015.",
+    "source": "Company Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_028",
+    "topic": "Amazon Founded",
+    "text": "Amazon was founded by Jeff Bezos in 1994 in his garage in Bellevue, Washington. This is TRUE. It started as an online bookstore and expanded to become the world's largest e-commerce company. Jeff Bezos stepped down as CEO in 2021.",
+    "source": "Company Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_029",
+    "topic": "Cristiano Ronaldo Goals",
+    "text": "Cristiano Ronaldo is one of the highest goal scorers in football history with over 900 career goals. This is TRUE. He has won multiple Ballon d'Or awards. He has played for Sporting CP, Manchester United, Real Madrid, Juventus, and Al-Nassr.",
+    "source": "FIFA, Football Statistics",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_030",
+    "topic": "Taj Mahal",
+    "text": "The Taj Mahal was built by Mughal Emperor Shah Jahan in memory of his wife Mumtaz Mahal. This is TRUE. Construction began in 1632 and was completed around 1653. It is located in Agra, India and is a UNESCO World Heritage Site.",
+    "source": "Historical Records, UNESCO",
+    "verified": true,
+    "claim_type": "true"
+  }
+]

@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1250 650" font-family="Arial, 'Helvetica Neue', sans-serif">
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#334155"/></marker>
+    <marker id="arr-dash" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#64748B"/></marker>
+  </defs>
+  <rect width="1250" height="650" fill="#FFFFFF"/>
+  <text x="625" y="40" font-size="22" font-weight="bold" fill="#0F172A" text-anchor="middle">VERIDEX — Data Flow Diagram (Level 1)</text>
+
+  <!-- ═══ CORE PROCESSES (Y=280) ═══ -->
+  <!-- External Entity: User -->
+  <rect x="40" y="250" width="100" height="60" fill="#E0F2FE" stroke="#0284C7" stroke-width="2"/>
+  <text x="90" y="285" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">User</text>
+
+  <!-- Process 1.0 -->
+  <circle cx="280" cy="280" r="60" fill="#F8FAFC" stroke="#1E293B" stroke-width="2"/>
+  <text x="280" y="270" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">1.0</text>
+  <text x="280" y="288" font-size="11" fill="#334155" text-anchor="middle">Input Processing</text>
+  <text x="280" y="304" font-size="9" fill="#64748B" text-anchor="middle">(OCR / Text)</text>
+
+  <!-- Process 2.0 -->
+  <circle cx="480" cy="280" r="60" fill="#FFF7ED" stroke="#EA580C" stroke-width="2"/>
+  <text x="480" y="270" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">2.0</text>
+  <text x="480" y="288" font-size="11" fill="#334155" text-anchor="middle">Claim Extraction</text>
+
+  <!-- Process 3.0 -->
+  <circle cx="680" cy="280" r="60" fill="#F0FDF4" stroke="#16A34A" stroke-width="2"/>
+  <text x="680" y="270" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">3.0</text>
+  <text x="680" y="288" font-size="11" fill="#334155" text-anchor="middle">Evidence Retrieval</text>
+
+  <!-- Process 4.0 -->
+  <circle cx="880" cy="280" r="60" fill="#FFF1F2" stroke="#E11D48" stroke-width="2"/>
+  <text x="880" y="270" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">4.0</text>
+  <text x="880" y="288" font-size="11" fill="#334155" text-anchor="middle">Debate Verification</text>
+
+  <!-- Process 5.0 -->
+  <circle cx="1080" cy="280" r="60" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
+  <text x="1080" y="270" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">5.0</text>
+  <text x="1080" y="288" font-size="11" fill="#334155" text-anchor="middle">Final Decision</text>
+
+  <!-- Horizontal Main Data Flows -->
+  <!-- User -> 1.0 -->
+  <line x1="140" y1="280" x2="214" y2="280" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="177" y="274" font-size="10" fill="#475569" text-anchor="middle">raw input</text>
+
+  <!-- 1.0 -> 2.0 -->
+  <line x1="340" y1="280" x2="414" y2="280" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="377" y="274" font-size="10" fill="#475569" text-anchor="middle">cleaned text</text>
+
+  <!-- 2.0 -> 3.0 -->
+  <line x1="540" y1="280" x2="614" y2="280" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="577" y="274" font-size="10" fill="#475569" text-anchor="middle">claims array</text>
+
+  <!-- 3.0 -> 4.0 -->
+  <line x1="740" y1="280" x2="814" y2="280" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="777" y="274" font-size="10" fill="#475569" text-anchor="middle">claim + ev logs</text>
+
+  <!-- 4.0 -> 5.0 -->
+  <line x1="940" y1="280" x2="1014" y2="280" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="977" y="274" font-size="10" fill="#475569" text-anchor="middle">verdicts</text>
+
+
+  <!-- ═══ DATA STORES (Y=100) ═══ -->
+  <!-- D1: FAISS (above 3.0) -->
+  <line x1="600" y1="100" x2="760" y2="100" stroke="#1E293B" stroke-width="2"/>
+  <line x1="600" y1="130" x2="760" y2="130" stroke="#1E293B" stroke-width="2"/>
+  <text x="680" y="120" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">D1: FAISS Vector DB</text>
+
+  <!-- Arrow 3.0 -> FAISS -->
+  <line x1="660" y1="220" x2="660" y2="136" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="635" y="180" font-size="10" fill="#475569" text-anchor="middle">query</text>
+  <!-- Arrow FAISS -> 3.0 -->
+  <line x1="700" y1="130" x2="700" y2="214" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arr-dash)"/>
+  <text x="735" y="180" font-size="10" fill="#64748B" text-anchor="middle">results</text>
+
+  <!-- D2: LRU Cache (above 5.0) -->
+  <line x1="1000" y1="100" x2="1160" y2="100" stroke="#1E293B" stroke-width="2"/>
+  <line x1="1000" y1="130" x2="1160" y2="130" stroke="#1E293B" stroke-width="2"/>
+  <text x="1080" y="120" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">D2: Session Cache</text>
+
+  <!-- Arrow 5.0 -> Cache -->
+  <line x1="1080" y1="220" x2="1080" y2="136" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="1115" y="180" font-size="10" fill="#475569" text-anchor="middle">store final result</text>
+
+
+  <!-- ═══ EXTERNAL APIS (Y=480) ═══ -->
+  <!-- Groq API (below 2.0/4.0) -->
+  <rect x="610" y="480" width="140" height="40" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+  <text x="680" y="505" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">Groq Cloud API</text>
+
+  <!-- 2.0 to Groq: Orthogonal L-path -->
+  <path d="M 460 340 L 460 490 L 604 490" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="420" y="420" font-size="10" fill="#475569" text-anchor="middle">prompt</text>
+  <!-- Groq to 2.0: Orthogonal L-path -->
+  <path d="M 610 510 L 480 510 L 480 346" fill="none" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arr-dash)"/>
+  <text x="500" y="420" font-size="10" fill="#64748B" text-anchor="middle">result</text>
+
+  <!-- 4.0 to Groq: Orthogonal L-path -->
+  <path d="M 900 340 L 900 490 L 756 490" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="940" y="420" font-size="10" fill="#475569" text-anchor="middle">debate prompt</text>
+  <!-- Groq to 4.0: Orthogonal L-path -->
+  <path d="M 750 510 L 880 510 L 880 346" fill="none" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arr-dash)"/>
+  <text x="860" y="420" font-size="10" fill="#64748B" text-anchor="middle">debate log</text>
+
+
+  <!-- Wiki/News API (below 3.0) -->
+  <rect x="760" y="600" width="100" height="30" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+  <text x="810" y="620" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">Wikipedia</text>
+  
+  <rect x="880" y="600" width="100" height="30" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+  <text x="930" y="620" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">NewsAPI</text>
+
+  <!-- 3.0 to Wiki -->
+  <path d="M 720 325 L 810 325 L 810 594" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  
+  <!-- 3.0 to News (branches off) -->
+  <path d="M 810 325 L 930 325 L 930 594" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="870" y="318" font-size="10" fill="#475569" text-anchor="middle">URL request</text>
+
+  <!-- Wiki/News back to 3.0 (orthogonal L-path) -->
+  <!-- Note: we route returning data safely around Groq box -->
+  <path d="M 760 615 L 700 615 L 700 346" fill="none" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arr-dash)"/>
+  <text x="680" y="580" font-size="10" fill="#64748B" text-anchor="middle">API JSON</text>
+  
+  <line x1="880" y1="615" x2="760" y2="615" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4,3"/>
+
+
+  <!-- ═══ FINAL VERDICT RETURN FLOW (Underneath everything) ═══ -->
+  <!-- Route 5.0 (Decision) output BACK to User on the far left -->
+  <!-- Down from 5.0 -->
+  <path d="M 1120 325 L 1180 325 L 1180 640 L 90 640 L 90 316" fill="none" stroke="#0284C7" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="625" y="630" font-size="14" font-weight="bold" fill="#0284C7" text-anchor="middle">Final Result (REAL / FAKE / UNCERTAIN) + Explanations displayed in Web UI</text>
+
+
+  <!-- Legend -->
+  <rect x="40" y="80" width="160" height="90" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="120" y="100" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle">DFD Legend</text>
+  <rect x="55" y="110" width="25" height="15" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.5"/>
+  <text x="90" y="122" font-size="9" fill="#334155">External Entity</text>
+  
+  <circle cx="67" cy="140" r="8" fill="#F8FAFC" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="90" y="143" font-size="9" fill="#334155">Core Process</text>
+  
+  <line x1="55" y1="155" x2="80" y2="155" stroke="#1E293B" stroke-width="2"/>
+  <line x1="55" y1="162" x2="80" y2="162" stroke="#1E293B" stroke-width="2"/>
+  <text x="90" y="162" font-size="9" fill="#334155">Data Store</text>
+</svg>

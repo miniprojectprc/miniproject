@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "ext_001",
+    "topic": "Indian History",
+    "text": "Mahatma Gandhi was born on October 2, 1869 in Porbandar, Gujarat. He led the Indian independence movement against British rule through nonviolent civil disobedience. He was assassinated on January 30, 1948. This is TRUE.",
+    "source": "Historical Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_002",
+    "topic": "Indian History",
+    "text": "Subhas Chandra Bose founded the Indian National Army (INA) to fight against British rule. He was also known as Netaji. He gave the famous slogan 'Give me blood, and I shall give you freedom'. This is TRUE.",
+    "source": "Historical Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_003",
+    "topic": "Indian Constitution",
+    "text": "The Indian Constitution was adopted on November 26, 1949 and came into effect on January 26, 1950. Dr. B.R. Ambedkar was the chairman of the drafting committee. It is the longest written constitution of any country. This is TRUE.",
+    "source": "Government Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_004",
+    "topic": "Indian History",
+    "text": "Jawaharlal Nehru was the first Prime Minister of India, not the president. He served as PM from 1947 until his death in 1964. Dr. Rajendra Prasad was the first President of India. The claim that Nehru was president of India or Pakistan is FALSE.",
+    "source": "Historical Records",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "ext_005",
+    "topic": "Indian History",
+    "text": "Sardar Vallabhbhai Patel was the first Deputy Prime Minister of India and was known as the Iron Man of India. He was responsible for the integration of 562 princely states into the Indian Union. This is TRUE.",
+    "source": "Historical Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_006",
+    "topic": "Pakistan History",
+    "text": "Pakistan was created on August 14, 1947 when British India was partitioned. Muhammad Ali Jinnah was the founder and first Governor-General of Pakistan. Liaquat Ali Khan was the first Prime Minister. This is TRUE.",
+    "source": "Historical Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_007",
+    "topic": "World War II",
+    "text": "World War II lasted from 1939 to 1945. Germany was led by Adolf Hitler. The war ended when Germany surrendered on May 8, 1945 and Japan surrendered on September 2, 1945 after atomic bombs were dropped on Hiroshima and Nagasaki. This is TRUE.",
+    "source": "Historical Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_008",
+    "topic": "Albert Einstein",
+    "text": "Albert Einstein was born on March 14, 1879 in Ulm, Germany. He developed the theory of relativity and won the Nobel Prize in Physics in 1921 for his explanation of the photoelectric effect. He became a US citizen in 1940. This is TRUE.",
+    "source": "Nobel Prize Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_009",
+    "topic": "Isaac Newton",
+    "text": "Sir Isaac Newton was born on January 4, 1643 in England. He formulated the laws of motion and universal gravitation. He did NOT discover gravity by having an apple fall on his head — this is a simplified legend. He also co-invented calculus. This is TRUE.",
+    "source": "Scientific Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_010",
+    "topic": "Solar System",
+    "text": "The Solar System has 8 planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune. Pluto was reclassified as a dwarf planet in 2006. The claim that the Sun revolves around the Earth is FALSE — Earth revolves around the Sun. This is TRUE.",
+    "source": "NASA, IAU",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_011",
+    "topic": "Human DNA",
+    "text": "Humans share approximately 98.7% of their DNA with chimpanzees. This is TRUE. The Human Genome Project was completed in 2003. Human DNA has approximately 3 billion base pairs and about 20,000-25,000 genes.",
+    "source": "National Human Genome Research Institute",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_012",
+    "topic": "Speed of Light",
+    "text": "The speed of light in a vacuum is approximately 299,792,458 meters per second (about 300,000 km/s). This is TRUE. Nothing with mass can travel faster than the speed of light according to Einstein's theory of special relativity.",
+    "source": "Physics Textbooks, NIST",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_013",
+    "topic": "Evolution",
+    "text": "The theory of evolution by natural selection was proposed by Charles Darwin. Humans evolved from common ancestors shared with apes, not directly from monkeys or chimpanzees. The claim that Darwin said humans came from monkeys is a misrepresentation. Evolution is TRUE and scientifically proven.",
+    "source": "Scientific Consensus",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_014",
+    "topic": "Geography India",
+    "text": "India is the seventh-largest country by area and the most populous country in the world (overtaking China in 2023). New Delhi is the capital of India. Mumbai is the financial capital. India has 28 states and 8 union territories. This is TRUE.",
+    "source": "Census of India, UN",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_015",
+    "topic": "Geography World Capitals",
+    "text": "Washington D.C. is the capital of the United States. London is the capital of the United Kingdom. Paris is the capital of France. Tokyo is the capital of Japan. Beijing is the capital of China. Canberra is the capital of Australia (NOT Sydney). This is TRUE.",
+    "source": "Geographic Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_016",
+    "topic": "Geography Rivers",
+    "text": "The Nile is traditionally considered the longest river in the world at about 6,650 km. The Amazon is the largest river by water volume. The Ganges is considered sacred in Hinduism. The Brahmaputra originates in Tibet. This is TRUE.",
+    "source": "Geographic Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_017",
+    "topic": "Geography Oceans",
+    "text": "The Pacific Ocean is the largest ocean, covering more than 30% of Earth's surface. There are 5 oceans: Pacific, Atlantic, Indian, Southern, and Arctic. The Mariana Trench in the Pacific is the deepest point on Earth at about 11,034 meters. This is TRUE.",
+    "source": "NOAA",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_018",
+    "topic": "Narendra Modi",
+    "text": "Narendra Modi became the 14th Prime Minister of India on May 26, 2014. He is a member of the Bharatiya Janata Party (BJP). He previously served as Chief Minister of Gujarat from 2001 to 2014. This is TRUE.",
+    "source": "Government of India",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_019",
+    "topic": "US Presidents",
+    "text": "Joe Biden became the 46th President of the United States on January 20, 2021. Barack Obama was the 44th president and the first African American president. Donald Trump was the 45th president. George Washington was the first president. This is TRUE.",
+    "source": "White House Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_020",
+    "topic": "United Nations",
+    "text": "The United Nations was established on October 24, 1945 after World War II. It has 193 member states. The UN Security Council has 5 permanent members: USA, UK, France, Russia, and China. The UN headquarters is in New York City. This is TRUE.",
+    "source": "United Nations",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_021",
+    "topic": "Cricket World Cup",
+    "text": "India won the Cricket World Cup in 1983 (led by Kapil Dev) and in 2011 (led by MS Dhoni). Australia has won the most Cricket World Cups with 6 titles. The claim that India won the 2023 ODI Cricket World Cup final is FALSE — Australia defeated India in the 2023 final. This is verified.",
+    "source": "ICC Records",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "ext_022",
+    "topic": "Olympics",
+    "text": "The Olympics originated in ancient Greece around 776 BC. The modern Olympic Games were founded by Pierre de Coubertin in 1896 in Athens. The 2024 Summer Olympics were held in Paris, France. India's first individual Olympic gold medal was won by Abhinav Bindra in 2008. This is TRUE.",
+    "source": "IOC Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_023",
+    "topic": "Football World Cup",
+    "text": "Brazil has won the most FIFA World Cups with 5 titles (1958, 1962, 1970, 1994, 2002). The 2022 World Cup was held in Qatar and won by Argentina. The claim that India has won a FIFA World Cup is FALSE — India has never qualified for a FIFA World Cup. This is verified.",
+    "source": "FIFA Records",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "ext_024",
+    "topic": "IPL Cricket",
+    "text": "The Indian Premier League (IPL) was founded in 2008 by the BCCI. Chennai Super Kings, led by MS Dhoni, is one of the most successful teams. Mumbai Indians has won the most IPL titles. The IPL is the most-attended cricket league in the world. This is TRUE.",
+    "source": "BCCI, IPL Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_025",
+    "topic": "Microsoft",
+    "text": "Microsoft was founded by Bill Gates and Paul Allen on April 4, 1975. Windows is the most widely used desktop operating system. Satya Nadella became CEO of Microsoft in 2014. Microsoft acquired LinkedIn in 2016 and GitHub in 2018. This is TRUE.",
+    "source": "Company Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_026",
+    "topic": "SpaceX",
+    "text": "SpaceX was founded by Elon Musk in 2002. SpaceX developed the Falcon 9 and Falcon Heavy rockets. The Crew Dragon spacecraft carries astronauts to the International Space Station. SpaceX is the first private company to send humans to orbit. This is TRUE.",
+    "source": "SpaceX, NASA Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_027",
+    "topic": "Artificial Intelligence",
+    "text": "Artificial Intelligence (AI) refers to computer systems that can perform tasks typically requiring human intelligence. Deep learning is a subset of machine learning using neural networks. The term 'Artificial Intelligence' was first coined by John McCarthy in 1956. This is TRUE.",
+    "source": "Academic Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_028",
+    "topic": "Internet History",
+    "text": "The World Wide Web was invented by Tim Berners-Lee in 1989 at CERN. The internet originated from ARPANET in the late 1960s. The first website went live in 1991. The claim that Al Gore invented the internet is FALSE — he supported its development but did not invent it. This is verified.",
+    "source": "CERN, Historical Records",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "ext_029",
+    "topic": "COVID Vaccines",
+    "text": "COVID-19 vaccines developed by Pfizer-BioNTech and Moderna use mRNA technology. The Oxford-AstraZeneca vaccine uses a viral vector approach. India's Covaxin was developed by Bharat Biotech. Vaccines do NOT alter human DNA — mRNA does not enter the cell nucleus. This is TRUE.",
+    "source": "WHO, CDC",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_030",
+    "topic": "Cancer Myths",
+    "text": "The claim that mobile phones cause brain cancer has NOT been proven by scientific research. WHO classifies mobile phone radiation as 'possibly carcinogenic' (Group 2B) but no definitive link has been established. Cancer is caused by genetic mutations, not phone use. This is verified.",
+    "source": "WHO, Cancer Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "ext_031",
+    "topic": "Antibiotics",
+    "text": "Antibiotics do NOT work against viruses — they only work against bacterial infections. Taking antibiotics for a cold or flu (which are viral) is ineffective and contributes to antibiotic resistance. This is TRUE and a major public health concern.",
+    "source": "WHO, Medical Research",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_032",
+    "topic": "Oxygen",
+    "text": "Earth's atmosphere contains approximately 21% oxygen, 78% nitrogen, and about 1% other gases. Trees and plants produce oxygen through photosynthesis. The Amazon rainforest produces about 6% of the world's oxygen (NOT 20% as commonly claimed). This is verified.",
+    "source": "Scientific Research",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_033",
+    "topic": "Water Formula",
+    "text": "Water has the chemical formula H2O, meaning each molecule consists of two hydrogen atoms and one oxygen atom. Water covers about 71% of Earth's surface. Only about 3% of Earth's water is freshwater. This is TRUE.",
+    "source": "Chemistry Textbooks",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_034",
+    "topic": "Gravity",
+    "text": "Gravity is a fundamental force of nature that attracts objects with mass toward each other. On Earth, the acceleration due to gravity is approximately 9.8 m/s². The Moon's gravity is about 1/6th of Earth's gravity. This is TRUE.",
+    "source": "Physics Textbooks",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_035",
+    "topic": "Democracy",
+    "text": "India is the world's largest democracy by population. Democracy is a system of government where citizens exercise power by voting. The word 'democracy' comes from the Greek words 'demos' (people) and 'kratos' (rule). This is TRUE.",
+    "source": "Political Science",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_036",
+    "topic": "RBI",
+    "text": "The Reserve Bank of India (RBI) was established on April 1, 1935. It is India's central bank and controls monetary policy. The RBI was nationalized in 1949. It regulates the banking system and issues Indian currency notes. This is TRUE.",
+    "source": "RBI Official",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_037",
+    "topic": "Indian Space",
+    "text": "ISRO (Indian Space Research Organisation) was founded in 1969. India's first satellite Aryabhata was launched in 1975. Mangalyaan (Mars Orbiter Mission) successfully reached Mars orbit in 2014, making India the first Asian nation to reach Mars orbit. The RLV-TD (Reusable Launch Vehicle Technology Demonstrator) was first tested in 2016 and landing experiment was conducted in 2023. This is TRUE.",
+    "source": "ISRO Official",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_038",
+    "topic": "Nobel Prize",
+    "text": "The Nobel Prize was established by Alfred Nobel's will in 1895. It is awarded annually in Physics, Chemistry, Medicine, Literature, Peace, and Economics. Rabindranath Tagore was the first Indian (and first non-European) to win the Nobel Prize in Literature in 1913. This is TRUE.",
+    "source": "Nobel Prize Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_039",
+    "topic": "Global Warming Myths",
+    "text": "The claim that climate change is a hoax is FALSE. Global average temperatures have risen by approximately 1.1°C since pre-industrial times. 97% of climate scientists agree human activities are causing climate change. The Paris Agreement (2015) aims to limit warming to 1.5°C.",
+    "source": "IPCC, NASA, NOAA",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "ext_040",
+    "topic": "Vaccination",
+    "text": "Vaccines do NOT cause autism. The original 1998 study by Andrew Wakefield claiming a link between MMR vaccine and autism was fraudulent and has been retracted. Multiple large-scale studies involving millions of children have found no connection between vaccines and autism. This is FALSE claim.",
+    "source": "WHO, CDC, Lancet Retraction",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "ext_041",
+    "topic": "Python Programming",
+    "text": "Python programming language was created by Guido van Rossum and first released in 1991. Python is named after the British comedy group Monty Python, not the snake. It is one of the most popular programming languages used in AI, web development, and data science. This is TRUE.",
+    "source": "Python Documentation",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_042",
+    "topic": "Mars",
+    "text": "Mars is the fourth planet from the Sun. It is called the Red Planet due to iron oxide on its surface. Mars has two small moons: Phobos and Deimos. A day on Mars is approximately 24 hours and 37 minutes. Mars does NOT have liquid water on its surface currently. This is TRUE.",
+    "source": "NASA",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_043",
+    "topic": "Wikipedia",
+    "text": "Wikipedia was founded by Jimmy Wales and Larry Sanger on January 15, 2001. It is a free online encyclopedia written collaboratively by volunteers. It is available in over 300 languages. The claim that Wikipedia is always accurate is FALSE — it can contain errors. This is verified.",
+    "source": "Wikimedia Foundation",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_044",
+    "topic": "Periodic Table",
+    "text": "The periodic table was created by Dmitri Mendeleev in 1869. It currently contains 118 confirmed elements. Hydrogen is the lightest element and the most abundant in the universe. Oganesson (element 118) is the heaviest known element. This is TRUE.",
+    "source": "IUPAC",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_045",
+    "topic": "Dinosaurs",
+    "text": "Dinosaurs went extinct approximately 66 million years ago, likely due to an asteroid impact. This is TRUE. Birds are the living descendants of dinosaurs. The claim that humans and dinosaurs coexisted is FALSE — humans appeared millions of years after dinosaurs went extinct.",
+    "source": "Paleontology Research",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_046",
+    "topic": "Cryptocurrency",
+    "text": "Bitcoin was the first cryptocurrency, created in 2009 by the pseudonymous Satoshi Nakamoto. Ethereum was created by Vitalik Buterin in 2015. Cryptocurrencies use blockchain technology. The claim that cryptocurrency is legal tender in most countries is FALSE — only El Salvador and Central African Republic have adopted Bitcoin as legal tender.",
+    "source": "Financial Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_047",
+    "topic": "Indian Languages",
+    "text": "India has 22 officially recognized languages in the Eighth Schedule of the Constitution. Hindi is the most widely spoken language. The claim that Hindi is the national language of India is FALSE — India has no national language, only official languages (Hindi and English for central government). This is verified.",
+    "source": "Constitution of India",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "ext_048",
+    "topic": "Titanic",
+    "text": "The RMS Titanic sank on April 15, 1912 after striking an iceberg during its maiden voyage from Southampton to New York. About 1,500 people died. It was NOT the largest ship ever built — it was the largest at that time. The wreck was discovered in 1985. This is TRUE.",
+    "source": "Historical Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_049",
+    "topic": "Nuclear Weapons",
+    "text": "The first nuclear weapon was detonated by the United States on July 16, 1945 (Trinity test). The atomic bombs dropped on Hiroshima (August 6, 1945) and Nagasaki (August 9, 1945) are the only nuclear weapons used in warfare. India conducted its first nuclear test in 1974. This is TRUE.",
+    "source": "Historical Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_050",
+    "topic": "Deepfake",
+    "text": "Deepfakes are AI-generated synthetic media that can create realistic fake videos and images. They pose a significant threat to misinformation. Deepfake technology uses deep learning and generative adversarial networks (GANs). The claim that all videos on the internet are real is FALSE. This is verified.",
+    "source": "AI Research",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_051",
+    "topic": "Mahabharata",
+    "text": "The Mahabharata is one of the two major Sanskrit epics of ancient India, the other being the Ramayana. It is attributed to sage Vyasa. The Bhagavad Gita is a part of the Mahabharata. It contains the Kurukshetra War narrative. This is TRUE.",
+    "source": "Literary Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_052",
+    "topic": "Kerala",
+    "text": "Kerala is a state in southern India known for its high literacy rate (over 96%). It was formed on November 1, 1956. Thiruvananthapuram is the capital. Kerala has the highest Human Development Index among Indian states. This is TRUE.",
+    "source": "Census of India",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_053",
+    "topic": "Mars Water",
+    "text": "Scientists have found evidence of water ice on Mars, particularly at the poles. NASA's Mars rovers have found minerals that form in the presence of water. However, the claim that Mars currently has flowing rivers of water on its surface is FALSE — Mars has no confirmed liquid water on its surface today.",
+    "source": "NASA, ESA",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "ext_054",
+    "topic": "Indian Railways",
+    "text": "Indian Railways is the fourth-largest railway network in the world. It was established in 1853 with the first train running from Mumbai to Thane. Indian Railways employs over 1.2 million people, making it one of the world's largest employers. This is TRUE.",
+    "source": "Indian Railways",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_055",
+    "topic": "WhatsApp Myths",
+    "text": "The claim that forwarding a message on WhatsApp 10 times will turn your chat color blue is FALSE. WhatsApp does not change colors based on message forwarding. WhatsApp forwards are labeled with a 'forwarded' tag. Chain messages on WhatsApp are typically misinformation.",
+    "source": "WhatsApp Official",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "ext_056",
+    "topic": "UPI Payments",
+    "text": "UPI (Unified Payments Interface) was launched by NPCI (National Payments Corporation of India) in 2016. It enables instant real-time bank transfers through mobile phones. UPI processed over 10 billion transactions per month in 2023. The claim that UPI charges transaction fees to users is generally FALSE for basic transfers.",
+    "source": "NPCI, RBI",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_057",
+    "topic": "Photosynthesis",
+    "text": "Photosynthesis is the process by which plants convert carbon dioxide and water into glucose and oxygen using sunlight. Chlorophyll is the green pigment that absorbs light energy. This process is essential for life on Earth as it produces oxygen. This is TRUE.",
+    "source": "Biology Textbooks",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_058",
+    "topic": "Quantum Computing",
+    "text": "Quantum computers use quantum bits (qubits) that can exist in multiple states simultaneously due to superposition. Google claimed quantum supremacy in 2019 with its Sycamore processor. Quantum computers have NOT made classical computers obsolete — they solve specific types of problems. This is TRUE.",
+    "source": "Scientific Research",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_059",
+    "topic": "Yoga",
+    "text": "Yoga originated in ancient India and is mentioned in the Rigveda. International Day of Yoga is celebrated on June 21 every year, adopted by the United Nations in 2014 at India's initiative. Yoga includes physical postures (asanas), breathing techniques (pranayama), and meditation. This is TRUE.",
+    "source": "UNESCO, UN",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_060",
+    "topic": "Electric Vehicles",
+    "text": "Electric vehicles (EVs) produce zero direct emissions while driving. The first practical electric car was built in the 1880s, before gasoline cars became popular. Tesla, BYD, and Nissan are major EV manufacturers. The claim that EVs are worse for the environment than petrol cars is FALSE when considering lifetime emissions.",
+    "source": "EPA, IEA",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_061",
+    "topic": "APJ Abdul Kalam",
+    "text": "Dr. APJ Abdul Kalam was the 11th President of India from 2002 to 2007. He was known as the Missile Man of India for his work in developing India's missile technology. He was a scientist at ISRO and DRDO before becoming president. He passed away on July 27, 2015. This is TRUE.",
+    "source": "Government of India",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_062",
+    "topic": "Black Hole",
+    "text": "A black hole is a region of spacetime where gravity is so strong that nothing, not even light, can escape. The first image of a black hole was captured in 2019 by the Event Horizon Telescope. Supermassive black holes exist at the center of most galaxies. This is TRUE.",
+    "source": "NASA, EHT",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_063",
+    "topic": "Food Myths",
+    "text": "The claim that eating carrots gives you night vision is a MYTH. While carrots contain vitamin A which is important for eye health, eating excessive carrots will not give superhuman night vision. This myth originated from British WWII propaganda to hide radar technology.",
+    "source": "Medical Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "ext_064",
+    "topic": "Renewable Energy",
+    "text": "Solar and wind energy are renewable sources of energy. India has set a target of 500 GW of renewable energy capacity by 2030. Solar energy is the fastest-growing source of electricity globally. The claim that renewable energy is too expensive to be practical is FALSE — solar is now cheaper than coal in most places.",
+    "source": "IEA, IRENA",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_065",
+    "topic": "Population",
+    "text": "India surpassed China as the world's most populous country in 2023 with over 1.4 billion people. China had been the most populous country for centuries. The global population reached 8 billion in November 2022. This is TRUE.",
+    "source": "UN Population Division",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_066",
+    "topic": "GDP",
+    "text": "As of 2024, the United States has the largest GDP in the world, followed by China. India is the fifth-largest economy by nominal GDP. The claim that India has the third-largest economy is TRUE only when measured by Purchasing Power Parity (PPP), not nominal GDP.",
+    "source": "IMF, World Bank",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_067",
+    "topic": "COVID Origin",
+    "text": "COVID-19 was first identified in Wuhan, China in December 2019. The WHO declared it a pandemic on March 11, 2020. The claim that COVID-19 was intentionally created in a lab as a bioweapon has NOT been proven — while a lab leak hypothesis is being investigated, there is no confirmed evidence of deliberate creation.",
+    "source": "WHO, Scientific Research",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_068",
+    "topic": "Milky Way",
+    "text": "The Milky Way is the galaxy that contains our Solar System. It is a barred spiral galaxy estimated to contain 100-400 billion stars. The Sun is located about 26,000 light-years from the center. Earth is in the Orion Arm of the Milky Way. This is TRUE.",
+    "source": "NASA, ESA",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_069",
+    "topic": "Statue of Unity",
+    "text": "The Statue of Unity in Gujarat, India is the world's tallest statue at 182 meters (597 feet). It depicts Sardar Vallabhbhai Patel. It was inaugurated on October 31, 2018. It is taller than the Statue of Liberty (93 meters including pedestal). This is TRUE.",
+    "source": "Government of India",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "ext_070",
+    "topic": "Aadhaar",
+    "text": "Aadhaar is a 12-digit unique identity number issued to residents of India by UIDAI. It is NOT a proof of citizenship — it is a proof of identity. The Aadhaar system was launched in 2009. Over 1.3 billion Aadhaar numbers have been issued. This is TRUE.",
+    "source": "UIDAI",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_001",
+    "topic": "Tesla",
+    "text": "Tesla, Inc. was founded in July 2003 by Martin Eberhard and Marc Tarpenning. Elon Musk joined Tesla in 2004 as chairman of the board and led the Series A funding round. Musk became CEO in 2008. The claim that Elon Musk founded Tesla is FALSE.",
+    "source": "Company Records, SEC Filings",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fact_002",
+    "topic": "COVID-19 Pandemic",
+    "text": "The World Health Organization (WHO) declared COVID-19 a pandemic on March 11, 2020. The disease is caused by the SARS-CoV-2 virus and was first identified in Wuhan, China in December 2019. This is a verified TRUE fact.",
+    "source": "WHO Official Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_003",
+    "topic": "Chandrayaan-3",
+    "text": "Chandrayaan-3 was launched by ISRO on July 14, 2023. It successfully landed on the Moon's south pole on August 23, 2023, making India the fourth country to land on the Moon and the first to land near the lunar south pole. This is TRUE.",
+    "source": "ISRO Official",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_004",
+    "topic": "FIFA World Cup 2022",
+    "text": "Argentina won the 2022 FIFA World Cup held in Qatar. They defeated France in the final on December 18, 2022. The match ended 3-3 after extra time, with Argentina winning 4-2 on penalties. Lionel Messi won the Golden Ball award. This is TRUE.",
+    "source": "FIFA Official",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_005",
+    "topic": "Moon Landing",
+    "text": "The first Moon landing was achieved by NASA's Apollo 11 mission on July 20, 1969. Neil Armstrong was the first human to walk on the Moon, followed by Buzz Aldrin. The Moon landing was NOT fake - it is one of humanity's greatest achievements verified by multiple independent sources worldwide.",
+    "source": "NASA Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_006",
+    "topic": "Flat Earth",
+    "text": "The claim that Earth is flat is FALSE. Earth is the third planet from the Sun and has a spherical shape (oblate spheroid). This has been proven by satellite imagery, physics, and centuries of scientific observation. The circumference at the equator is approximately 40,075 kilometers.",
+    "source": "NASA, Scientific Consensus",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fact_007",
+    "topic": "COVID Vaccine Microchips",
+    "text": "The claim that COVID-19 vaccines contain microchips is FALSE. COVID-19 vaccines do not contain microchips or tracking devices. The vaccines contain mRNA or viral vector technology to teach the immune system to fight the virus. This conspiracy theory has been thoroughly debunked.",
+    "source": "CDC, WHO, FDA",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fact_008",
+    "topic": "5G COVID",
+    "text": "The claim that 5G networks cause COVID-19 is FALSE. COVID-19 is caused by a virus that spreads through respiratory droplets. 5G is a telecommunications technology that uses radio waves, which cannot transmit viruses. There is no scientific connection between 5G and any disease.",
+    "source": "WHO, Scientific Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fact_009",
+    "topic": "Climate Change",
+    "text": "Climate change is real and primarily caused by human activities, particularly the burning of fossil fuels. This is TRUE and supported by 97% of climate scientists. The global average temperature has risen by approximately 1.1 degrees Celsius since pre-industrial times.",
+    "source": "IPCC, NASA, NOAA",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_010",
+    "topic": "Great Wall Visibility",
+    "text": "The claim that the Great Wall of China is visible from space with naked eye is FALSE. The wall is only about 5-8 meters wide, which is too narrow to be seen from orbit. This myth has been debunked by astronauts including Chinese astronaut Yang Liwei.",
+    "source": "NASA, Astronaut Testimonies",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fact_011",
+    "topic": "10 Percent Brain",
+    "text": "The claim that humans only use 10% of their brain is FALSE. Humans use 100% of their brain. Brain imaging studies show that all areas of the brain have a function and are active at different times. No brain region is completely inactive.",
+    "source": "Neuroscience Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fact_012",
+    "topic": "India Independence",
+    "text": "India gained independence from British rule on August 15, 1947. This is TRUE. Jawaharlal Nehru became the first Prime Minister of India. The Indian Independence Act 1947 was passed by the British Parliament.",
+    "source": "Historical Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_013",
+    "topic": "Twitter X Acquisition",
+    "text": "Elon Musk acquired Twitter in October 2022 for approximately $44 billion. This is TRUE. He rebranded the platform to 'X' in July 2023. Twitter was originally founded by Jack Dorsey, Noah Glass, Biz Stone, and Evan Williams in 2006.",
+    "source": "SEC Filings, News Reports",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_014",
+    "topic": "ChatGPT OpenAI",
+    "text": "ChatGPT was released by OpenAI on November 30, 2022. This is TRUE. OpenAI was founded in 2015 by Sam Altman, Elon Musk, and others. GPT-4 was released in March 2023.",
+    "source": "OpenAI Official",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_015",
+    "topic": "Mount Everest",
+    "text": "Mount Everest is the highest mountain on Earth, with a peak at 8,848.86 meters above sea level. This is TRUE. It is located in the Himalayas on the border between Nepal and Tibet. The first confirmed summit was by Edmund Hillary and Tenzing Norgay on May 29, 1953.",
+    "source": "Geographic Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_016",
+    "topic": "Apple iPhone",
+    "text": "The first iPhone was released by Apple on June 29, 2007. This is TRUE. Steve Jobs announced it on January 9, 2007. The claim that Apple invented the smartphone is partially true - while smartphones existed before, iPhone revolutionized the industry.",
+    "source": "Apple Official",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_017",
+    "topic": "Water Fluoridation",
+    "text": "Water fluoridation is the practice of adding fluoride to public water supplies to reduce tooth decay. This is a verified public health measure supported by WHO, CDC, and dental associations worldwide. Claims that fluoride is a mind control agent are FALSE conspiracy theories.",
+    "source": "CDC, WHO, Dental Associations",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_018",
+    "topic": "GMO Safety",
+    "text": "Genetically modified organisms (GMOs) approved for consumption are safe according to scientific consensus. This is TRUE. Major scientific organizations including WHO, FDA, and National Academy of Sciences have concluded that approved GMO foods are safe to eat.",
+    "source": "WHO, FDA, Scientific Consensus",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_019",
+    "topic": "Moon Landing Hoax",
+    "text": "The claim that the Moon landing was faked is FALSE. The Apollo 11 Moon landing on July 20, 1969 was real and well-documented. Retroreflectors left on the Moon can still be used by scientists today. Multiple independent sources including the Soviet Union confirmed the landing.",
+    "source": "NASA, Independent Verification",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fact_020",
+    "topic": "Drinking Bleach COVID",
+    "text": "The claim that drinking bleach can cure COVID-19 is EXTREMELY FALSE and DANGEROUS. Ingesting bleach can cause severe burns, organ damage, and death. There is no evidence that bleach has any benefit against COVID-19 or any other illness when consumed.",
+    "source": "FDA, Poison Control, Medical Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fact_021",
+    "topic": "Bill Gates Microchips",
+    "text": "The claim that Bill Gates wants to implant microchips in people through vaccines is FALSE. This is a debunked conspiracy theory. Bill Gates and the Gates Foundation have funded vaccine research but have never proposed or supported microchip implantation.",
+    "source": "Fact-Checkers, Gates Foundation",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fact_022",
+    "topic": "Sachin Tendulkar",
+    "text": "Sachin Tendulkar is the highest run-scorer in international cricket history with 34,357 runs. This is TRUE. He played for India from 1989 to 2013. He holds the record for most centuries (100) in international cricket.",
+    "source": "ICC Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_023",
+    "topic": "Virat Kohli",
+    "text": "Virat Kohli is one of the greatest batsmen in cricket history. He has scored over 25,000 runs in international cricket. He was captain of the Indian cricket team. He is known for his aggressive batting style and fitness.",
+    "source": "ICC Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_024",
+    "topic": "Indian Elections",
+    "text": "India has the largest democracy in the world with over 900 million eligible voters. General elections are held every 5 years. The Election Commission of India is responsible for conducting elections. Electronic Voting Machines (EVMs) are used in Indian elections.",
+    "source": "Election Commission of India",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_025",
+    "topic": "Bitcoin",
+    "text": "Bitcoin was created in 2009 by an anonymous person or group using the pseudonym Satoshi Nakamoto. This is TRUE. Bitcoin is a decentralized cryptocurrency. The claim that Bitcoin is backed by physical gold is FALSE - Bitcoin has no physical backing.",
+    "source": "Blockchain Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_026",
+    "topic": "Facebook Meta",
+    "text": "Facebook was founded by Mark Zuckerberg in 2004. This is TRUE. The company rebranded to Meta in October 2021. Facebook acquired Instagram in 2012 and WhatsApp in 2014.",
+    "source": "SEC Filings, Company Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_027",
+    "topic": "Google Founded",
+    "text": "Google was founded by Larry Page and Sergey Brin in 1998 while they were PhD students at Stanford University. This is TRUE. The company went public in 2004. Google became a subsidiary of Alphabet Inc. in 2015.",
+    "source": "Company Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_028",
+    "topic": "Amazon Founded",
+    "text": "Amazon was founded by Jeff Bezos in 1994 in his garage in Bellevue, Washington. This is TRUE. It started as an online bookstore and expanded to become the world's largest e-commerce company. Jeff Bezos stepped down as CEO in 2021.",
+    "source": "Company Records",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_029",
+    "topic": "Cristiano Ronaldo Goals",
+    "text": "Cristiano Ronaldo is one of the highest goal scorers in football history with over 900 career goals. This is TRUE. He has won multiple Ballon d'Or awards. He has played for Sporting CP, Manchester United, Real Madrid, Juventus, and Al-Nassr.",
+    "source": "FIFA, Football Statistics",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fact_030",
+    "topic": "Taj Mahal",
+    "text": "The Taj Mahal was built by Mughal Emperor Shah Jahan in memory of his wife Mumtaz Mahal. This is TRUE. Construction began in 1632 and was completed around 1653. It is located in Agra, India and is a UNESCO World Heritage Site.",
+    "source": "Historical Records, UNESCO",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "liar_0001",
+    "topic": "Economy",
+    "text": "The claim that unemployment in the US dropped to 0% is FALSE. The US unemployment rate has never reached 0%. As of 2024, it was approximately 3.7%. PolitiFact rating: FALSE.",
+    "source": "LIAR Dataset (PolitiFact)",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "liar_0002",
+    "topic": "Healthcare",
+    "text": "The Affordable Care Act (Obamacare) was signed into law in 2010. It expanded health insurance coverage to millions of Americans. The claim that it was repealed is FALSE — it is still in effect. PolitiFact rating: FALSE.",
+    "source": "LIAR Dataset (PolitiFact)",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "liar_0003",
+    "topic": "Education",
+    "text": "The United States spends more per student on education than most other developed countries. This is TRUE according to OECD data. However, outcomes do not always match spending levels. PolitiFact rating: TRUE.",
+    "source": "LIAR Dataset (PolitiFact)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "liar_0004",
+    "topic": "Immigration",
+    "text": "Immigrants commit crimes at lower rates than native-born citizens according to multiple studies. The claim that immigrants increase crime rates is MOSTLY FALSE based on available data. PolitiFact rating: MOSTLY FALSE.",
+    "source": "LIAR Dataset (PolitiFact)",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "liar_0005",
+    "topic": "Taxes",
+    "text": "The claim that the US has the highest tax rates in the world is FALSE. Many European countries have higher tax rates. The US effective tax rate for corporations after the 2017 tax reform was 21%. PolitiFact rating: FALSE.",
+    "source": "LIAR Dataset (PolitiFact)",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "liar_0006",
+    "topic": "Environment",
+    "text": "The US withdrew from the Paris Climate Agreement under President Trump in 2020 and rejoined under President Biden in 2021. This is TRUE. The Paris Agreement aims to limit global warming to 1.5°C. PolitiFact rating: TRUE.",
+    "source": "LIAR Dataset (PolitiFact)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "liar_0007",
+    "topic": "Military",
+    "text": "The United States has the largest military budget in the world, spending more than the next several countries combined. This is TRUE. US military spending exceeded $800 billion in 2023. PolitiFact rating: TRUE.",
+    "source": "LIAR Dataset (PolitiFact)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "liar_0008",
+    "topic": "Social Media",
+    "text": "The claim that social media companies are legally required to allow all speech on their platforms is FALSE. Section 230 gives platforms the right to moderate content. Private companies can set their own rules. PolitiFact rating: FALSE.",
+    "source": "LIAR Dataset (PolitiFact)",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "liar_0009",
+    "topic": "Elections",
+    "text": "India conducted the world's largest democratic election in 2024 with over 960 million eligible voters. Electronic Voting Machines (EVMs) were used. This is TRUE. India uses a multi-phase election system managed by the Election Commission. PolitiFact rating: TRUE.",
+    "source": "LIAR Dataset (PolitiFact)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "liar_0010",
+    "topic": "Food Safety",
+    "text": "The claim that MSG (monosodium glutamate) is dangerous and causes headaches has been debunked by multiple studies. The FDA classifies MSG as generally recognized as safe (GRAS). PolitiFact rating: FALSE.",
+    "source": "LIAR Dataset (PolitiFact)",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fever_0001",
+    "topic": "History",
+    "text": "The French Revolution began in 1789. It led to the end of the monarchy in France. The Bastille was stormed on July 14, 1789. FEVER verdict: SUPPORTED by Wikipedia evidence.",
+    "source": "FEVER Dataset (Wikipedia)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fever_0002",
+    "topic": "Science",
+    "text": "DNA stands for Deoxyribonucleic Acid. It carries genetic instructions for development and functioning of living organisms. The double helix structure was discovered by Watson and Crick in 1953. FEVER verdict: SUPPORTED by Wikipedia evidence.",
+    "source": "FEVER Dataset (Wikipedia)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fever_0003",
+    "topic": "Geography",
+    "text": "The Sahara is the largest hot desert in the world, located in North Africa. It covers approximately 9.2 million square kilometers. FEVER verdict: SUPPORTED by Wikipedia evidence.",
+    "source": "FEVER Dataset (Wikipedia)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fever_0004",
+    "topic": "Science",
+    "text": "Oxygen has the atomic number 8. It is essential for respiration in most living organisms. Oxygen makes up about 21% of Earth's atmosphere. FEVER verdict: SUPPORTED by Wikipedia evidence.",
+    "source": "FEVER Dataset (Wikipedia)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fever_0005",
+    "topic": "History",
+    "text": "The Berlin Wall fell on November 9, 1989. It had divided East and West Berlin since 1961. Germany was reunified on October 3, 1990. FEVER verdict: SUPPORTED by Wikipedia evidence.",
+    "source": "FEVER Dataset (Wikipedia)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fever_0006",
+    "topic": "Science",
+    "text": "The speed of sound in air at 20°C is approximately 343 meters per second. Sound travels faster in water (about 1,480 m/s) and even faster in steel (about 5,960 m/s). FEVER verdict: SUPPORTED by Wikipedia evidence.",
+    "source": "FEVER Dataset (Wikipedia)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fever_0007",
+    "topic": "History",
+    "text": "The Roman Empire fell in 476 AD when the last Western Roman Emperor Romulus Augustulus was deposed. The Eastern Roman Empire (Byzantine Empire) continued until 1453. FEVER verdict: SUPPORTED by Wikipedia evidence.",
+    "source": "FEVER Dataset (Wikipedia)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fever_0008",
+    "topic": "Geography",
+    "text": "Mount Kilimanjaro is the highest mountain in Africa at 5,895 meters. It is located in Tanzania. Despite being near the equator, it has glaciers at its summit. FEVER verdict: SUPPORTED by Wikipedia evidence.",
+    "source": "FEVER Dataset (Wikipedia)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fever_0009",
+    "topic": "Biology",
+    "text": "The human body has 206 bones in adulthood. Babies are born with approximately 270 bones, many of which fuse together as they grow. The femur (thigh bone) is the longest bone. FEVER verdict: SUPPORTED by Wikipedia evidence.",
+    "source": "FEVER Dataset (Wikipedia)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fever_0010",
+    "topic": "Technology",
+    "text": "The transistor was invented at Bell Labs in 1947 by John Bardeen, Walter Brattain, and William Shockley. It revolutionized electronics and computing. They received the Nobel Prize in Physics in 1956. FEVER verdict: SUPPORTED by Wikipedia evidence.",
+    "source": "FEVER Dataset (Wikipedia)",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fn_001",
+    "topic": "Health Misinformation",
+    "text": "The claim that drinking warm water kills the coronavirus is FALSE. While staying hydrated is important, warm water does not kill viruses. COVID-19 is killed by the immune system, not by water temperature. This misinformation spread widely on WhatsApp and social media.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_002",
+    "topic": "Health Misinformation",
+    "text": "The claim that holding your breath for 10 seconds can diagnose COVID-19 is FALSE. COVID-19 can only be diagnosed through RT-PCR or Rapid Antigen tests. Self-diagnosis through breath-holding is not a medical test.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_003",
+    "topic": "Science Misinformation",
+    "text": "The claim that vaccines cause autism is FALSE. The original 1998 Wakefield study was fraudulent and retracted. Over 1.2 million children have been studied and NO link between vaccines and autism has been found. Anti-vaccine misinformation is a major public health threat.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_004",
+    "topic": "Political Misinformation",
+    "text": "Fake news about election fraud often spreads during election seasons. Research shows that most claims of widespread election fraud in democracies are unsubstantiated. Electoral integrity depends on institutional safeguards, not social media claims.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_005",
+    "topic": "Technology Misinformation",
+    "text": "The claim that AI will replace all human jobs within 5 years is MISLEADING. While AI automates certain tasks, most experts predict it will transform jobs rather than eliminate them entirely. New job categories will emerge alongside AI adoption.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_006",
+    "topic": "Financial Misinformation",
+    "text": "The claim that you can get rich quickly through cryptocurrency with no risk is FALSE. Cryptocurrency investments are highly volatile and risky. Many people have lost significant money in crypto crashes. No investment is risk-free.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_007",
+    "topic": "Health Misinformation",
+    "text": "The claim that cow urine can cure cancer or COVID-19 is FALSE. There is no scientific evidence supporting medicinal properties of cow urine for treating serious diseases. This misinformation has been debunked by medical organizations.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_008",
+    "topic": "Environmental Misinformation",
+    "text": "The claim that polar bears are thriving and not affected by climate change is FALSE. Polar bear populations are threatened by Arctic ice loss. While some populations have stabilized due to hunting protections, climate change remains the primary long-term threat.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_009",
+    "topic": "Science Misinformation",
+    "text": "The claim that the Earth is only 6,000 years old is FALSE. Scientific evidence from radiometric dating, geology, and astronomy confirms the Earth is approximately 4.54 billion years old. This is supported by overwhelming scientific consensus.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_010",
+    "topic": "Media Literacy",
+    "text": "Deepfake videos can create convincing but entirely fake footage of real people saying or doing things they never did. These are AI-generated using deep learning. Not all videos on the internet are authentic. Critical media literacy is essential in the digital age.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fn_011",
+    "topic": "Indian Misinformation",
+    "text": "The claim that India's GDP surpassed that of the United Kingdom making it 5th largest economy is TRUE as of 2022. India overtook the UK in nominal GDP. However, India's GDP per capita remains much lower than the UK's. This is a verified fact.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fn_012",
+    "topic": "Space Misinformation",
+    "text": "The claim that NASA found alien life on Mars is FALSE as of 2024. While NASA's rovers have found evidence of ancient water and organic molecules on Mars, no confirmed evidence of past or present life has been discovered yet.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_013",
+    "topic": "Nutrition Misinformation",
+    "text": "The claim that eating fat makes you fat is an oversimplification and MISLEADING. Healthy fats (found in nuts, avocados, olive oil) are essential for health. Weight gain is primarily caused by consuming more total calories than you burn, regardless of the source.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_014",
+    "topic": "Technology Misinformation",
+    "text": "The claim that your phone is always listening to your conversations for targeted ads is largely FALSE. While apps may access microphones with permission, major tech companies have denied using ambient audio for ad targeting. Studies have not found evidence of mass audio surveillance.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_015",
+    "topic": "History Misinformation",
+    "text": "The claim that Christopher Columbus discovered America is MISLEADING. Indigenous peoples had been living in the Americas for thousands of years before Columbus arrived in 1492. Additionally, Norse explorer Leif Erikson reached North America around 1000 AD, centuries before Columbus.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_016",
+    "topic": "Medicine",
+    "text": "Homeopathy is a system of alternative medicine. Scientific studies and systematic reviews have found that homeopathic remedies perform no better than placebos. Major medical organizations including NHS and Australian NHMRC do not recommend homeopathy as a treatment.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fn_017",
+    "topic": "Indian Current Affairs",
+    "text": "The Goods and Services Tax (GST) was implemented in India on July 1, 2017. It replaced multiple indirect taxes with a single tax system. It was passed as the 101st Constitutional Amendment. This is TRUE.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fn_018",
+    "topic": "Sports Misinformation",
+    "text": "MS Dhoni led India to win the 2011 Cricket World Cup, defeating Sri Lanka in the final at Mumbai. He hit the winning six. India had previously won the World Cup in 1983 under Kapil Dev. This is TRUE.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "true"
+  },
+  {
+    "id": "fn_019",
+    "topic": "Education Misinformation",
+    "text": "The claim that people have different learning styles (visual, auditory, kinesthetic) that significantly affect learning outcomes has been largely debunked by research. While people may have preferences, studies show no significant benefit from matching teaching to supposed learning styles.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  },
+  {
+    "id": "fn_020",
+    "topic": "Psychology",
+    "text": "The claim that humans only use 10% of their brain is a persistent myth and is FALSE. Brain imaging studies show that all areas of the brain have a function and virtually all of the brain is active over a 24-hour period.",
+    "source": "FakeNewsNet/WELFake Research",
+    "verified": true,
+    "claim_type": "false"
+  }
+]

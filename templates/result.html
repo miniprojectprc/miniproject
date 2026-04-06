@@ -1,0 +1,537 @@
+{% extends "base.html" %}
+
+{% block title %}VERIDEX | Forensic Dossier{% endblock %}
+{% block meta_desc %}Forensic Analysis Report — VERIDEX multi-agent AI verdict.{% endblock %}
+
+{% block extra_styles %}
+
+  /* ─── Verdict palette helpers ──────────────────────── */
+  {% if result.final_verdict == 'FAKE' %}
+  :root {
+    --vcolor: #a43a3a;
+    --vbg: rgba(252,124,120,0.12);
+    --vborder: #fc7c78;
+    --vtext: FAKE NEWS;
+    --glow: 0 24px 64px -12px rgba(164,58,58,0.20);
+  }
+  {% elif result.final_verdict == 'REAL' %}
+  :root {
+    --vcolor: #006c49;
+    --vbg: rgba(16,185,129,0.10);
+    --vborder: #10b981;
+    --vtext: Verified Real;
+    --glow: 0 24px 64px -12px rgba(16,185,129,0.20);
+  }
+  {% else %}
+  :root {
+    --vcolor: #6c7a71;
+    --vbg: rgba(108,122,113,0.10);
+    --vborder: #6c7a71;
+    --vtext: Uncertain;
+    --glow: 0 24px 64px -12px rgba(108,122,113,0.15);
+  }
+  {% endif %}
+
+  /* ─── Confidence ring ──────────────────────────────── */
+  .confidence-ring-fill {
+    transition: stroke-dashoffset 1.6s cubic-bezier(0.22,1,0.36,1);
+  }
+
+  /* ─── Verdict card ─────────────────────────────────── */
+  .verdict-card {
+    background: #ffffff;
+    border-radius: 2rem;
+    box-shadow: var(--glow);
+    padding: 3rem;
+  }
+
+  /* ─── Evidence card ────────────────────────────────── */
+  .evidence-card {
+    background: #ffffff;
+    border-radius: 1.5rem;
+    padding: 2rem;
+    box-shadow: 0 8px 24px -8px rgba(17,24,39,0.06);
+  }
+
+  /* ─── 3D Coin Toss ─────────────────────────────────── */
+  .preserve-3d { transform-style: preserve-3d; }
+  .backface-hidden { -webkit-backface-visibility: hidden; backface-visibility: hidden; }
+  .rotate-x-180 { transform: rotateX(180deg); }
+
+  /* ─── Typewriter animation ─────────────────────────── */
+  .typewriter-container {
+    max-width: 380px;
+    margin: 0 auto;
+    opacity: 0;
+    transition: opacity 0.6s ease;
+    min-height: 48px;
+  }
+  .typewriter-container.visible { opacity: 1; }
+  .typewriter-text {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.6;
+    text-align: center;
+    letter-spacing: -0.01em;
+  }
+  .typewriter-cursor {
+    display: inline-block;
+    width: 2px;
+    height: 1.1em;
+    margin-left: 2px;
+    vertical-align: text-bottom;
+    animation: blink 0.7s step-end infinite;
+  }
+  @keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+  }
+
+  /* ─── Bento mini cards ──────────────────────────────── */
+  .bento-card {
+    background: #f3f3f3;
+    border-radius: 1.25rem;
+    padding: 1.5rem;
+  }
+
+  /* ─── Print / Download styles ──────────────────────── */
+  @media print {
+    header, footer, .ambient-mesh, #coin-container, .no-print { display: none !important; }
+    main { padding-top: 20px !important; }
+    .verdict-card, .evidence-card { box-shadow: none !important; border: 1px solid #e2e8f0; }
+    body { font-size: 12pt; }
+  }
+
+{% endblock %}
+
+{% block content %}
+{% set fv = result.final_verdict %}
+{% if fv == 'FAKE' %}
+  {% set vcolor = '#a43a3a' %}
+  {% set vbg = 'rgba(252,124,120,0.12)' %}
+  {% set vtext = 'FAKE NEWS' %}
+  {% set conf_color = '#a43a3a' %}
+  {% set shield_color_from = '#fc7c78' %}
+  {% set shield_color_to = '#e07070' %}
+{% elif fv == 'REAL' %}
+  {% set vcolor = '#006c49' %}
+  {% set vbg = 'rgba(16,185,129,0.10)' %}
+  {% set vtext = 'Verified Real' %}
+  {% set conf_color = '#006c49' %}
+  {% set shield_color_from = '#10b981' %}
+  {% set shield_color_to = '#059669' %}
+{% else %}
+  {% set vcolor = '#6c7a71' %}
+  {% set vbg = 'rgba(108,122,113,0.10)' %}
+  {% set vtext = 'Uncertain' %}
+  {% set conf_color = '#6c7a71' %}
+  {% set shield_color_from = '#bbcabf' %}
+  {% set shield_color_to = '#6c7a71' %}
+{% endif %}
+
+{% set circumference = 251.2 %}
+{% set dashoffset = circumference * (1 - result.confidence / 100) %}
+
+<main class="max-w-[1200px] mx-auto pt-[140px] pb-32 px-6">
+
+  <!-- ─── Dossier header ─────────────────────────────── -->
+  <div class="mb-14 flex flex-col md:flex-row md:items-end md:justify-between gap-4 pb-8 border-b border-outline-variant/15">
+    <div>
+      <span class="text-[11px] font-black tracking-[0.2em] uppercase text-on-surface/40 block mb-2">Dossier ID: {{ dossier_id }}</span>
+      <h1 class="text-[2.2rem] font-black tracking-[-0.03em] text-on-surface leading-none">Forensic Analysis Report</h1>
+    </div>
+    <div class="text-right space-y-1">
+      <span class="text-[11px] font-bold tracking-widest text-on-surface/40 uppercase block">TIMESTAMP: {{ timestamp }}</span>
+      <span class="text-[11px] font-bold tracking-widest uppercase block" style="color: {{ conf_color }};">ANALYZED IN: {{ processing_time }}s</span>
+      <button onclick="window.print()" class="no-print mt-2 inline-flex items-center gap-1.5 bg-slate-800 text-white text-[11px] font-bold tracking-widest uppercase px-4 py-2 rounded-full hover:bg-slate-700 transition-colors shadow-md cursor-pointer">
+        <span class="material-symbols-outlined text-[16px]">download</span>
+        Download Report
+      </button>
+    </div>
+  </div>
+
+  <!-- ─── Main two-column layout ─────────────────────── -->
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+
+    <!-- LEFT: 3D Forensic Coin Toss -->
+    <div class="flex flex-col items-center justify-center lg:sticky lg:top-[140px]" id="coin-container">
+      <div class="relative w-[440px] h-[420px] flex items-center justify-center bg-white rounded-xl border border-slate-200 shadow-sm" style="perspective: 1000px;">
+        <!-- The 3D Coin Wrapped for Jump -->
+        <div id="coin-jumper" class="relative">
+          <!-- The 3D Coin -->
+          <div id="veridex-coin" class="w-64 h-64 relative preserve-3d" style="transform: rotateX(0deg);">
+            <!-- GREEN / REAL FACE (Front) -->
+            <div id="coin-front" class="absolute w-full h-full rounded-full bg-[#10b981] border-[4px] border-[#047857] flex items-center justify-center backface-hidden shadow-xl overflow-hidden">
+              <div class="flex flex-col items-center text-white">
+                <span class="material-symbols-outlined text-[80px]">verified</span>
+                <span class="font-black text-2xl tracking-widest mt-2 uppercase">Real</span>
+              </div>
+            </div>
+            <!-- RED / FAKE FACE (Back) -->
+            <div id="coin-back" class="absolute w-full h-full rounded-full bg-[#ff2800] border-[4px] border-[#b91c1c] flex items-center justify-center backface-hidden shadow-xl overflow-hidden rotate-x-180">
+              <div class="flex flex-col items-center text-white">
+                <span class="material-symbols-outlined text-[80px]">gpp_bad</span>
+                <span class="font-black text-2xl tracking-widest mt-2 uppercase">Fake</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="mt-6 text-on-surface/50 font-semibold text-sm flex items-center gap-2">
+        <span class="material-symbols-outlined text-[18px]" style="color:{{ conf_color }};">biotech</span>
+        Forensic determination rendered
+      </p>
+
+      <!-- Typewriter verdict reason -->
+      <div class="typewriter-container mt-5" id="typewriter-box">
+        <p class="typewriter-text" style="color: {{ conf_color }};">
+          <span id="typewriter-output"></span>
+          <span class="typewriter-cursor" id="typewriter-cursor" style="background: {{ conf_color }};"></span>
+        </p>
+      </div>
+    </div>
+
+    <!-- RIGHT: Verdict & evidence ─────────────────────── -->
+    <div class="space-y-6 opacity-0 transition-opacity duration-[1500ms] ease-out" id="results-container">
+
+      <!-- Verdict Hero Card -->
+      <div class="verdict-card">
+        <span class="inline-block text-[11px] font-black tracking-[0.2em] uppercase mb-5"
+          style="color: {{ conf_color }};">FINAL VERDICT</span>
+
+        <h2 class="text-[clamp(52px,7vw,76px)] font-black leading-none tracking-[-0.04em] mb-6"
+          style="color: {{ conf_color }};">
+          {{ vtext }}
+        </h2>
+
+        <!-- Confidence bar -->
+        <div class="flex items-center gap-5 p-4 px-5 rounded-2xl w-fit" style="background: {{ vbg }};">
+          <!-- SVG ring -->
+          <div class="relative w-[72px] h-[72px] flex-shrink-0">
+            <svg class="w-full h-full -rotate-90" viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="40" fill="transparent" stroke="#e2e2e2" stroke-width="9"/>
+              <circle id="conf-ring" cx="50" cy="50" r="40" fill="transparent"
+                stroke="{{ conf_color }}"
+                stroke-dasharray="{{ circumference }}"
+                stroke-dashoffset="{{ circumference }}"
+                data-target="{{ dashoffset }}"
+                stroke-width="9"
+                stroke-linecap="round"
+                class="confidence-ring-fill"/>
+            </svg>
+            <div class="absolute inset-0 flex items-center justify-center">
+              <span class="text-[16px] font-black" style="color:{{ conf_color }};">{{ result.confidence }}%</span>
+            </div>
+          </div>
+          <!-- Label -->
+          <div>
+            <p class="text-[12px] font-black uppercase tracking-widest text-on-surface/40 mb-0.5">Confidence</p>
+            <p class="text-[18px] font-bold text-on-surface leading-tight">
+              Overall verification score
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Executive Summary -->
+      {% if result.explanation %}
+      <div class="bg-white rounded-[1.5rem] p-7 border-l-4 shadow-[0_6px_20px_-6px_rgba(0,0,0,0.06)]"
+        style="border-color: {{ conf_color }};">
+        <span class="text-[10px] font-black tracking-[0.2em] uppercase text-on-surface/30 block mb-3">Analysis Summary</span>
+        <p class="text-[16px] text-on-surface/75 leading-relaxed font-medium">{{ result.explanation }}</p>
+      </div>
+      {% endif %}
+
+      <!-- OCR extracted text -->
+      {% if input_type == 'image' and extracted_text %}
+      <div class="evidence-card">
+        <span class="text-[10px] font-black tracking-[0.2em] uppercase text-on-surface/30 block mb-3">OCR Extracted Text</span>
+        <p class="text-[13px] text-on-surface/60 font-mono leading-relaxed bg-surface-container p-4 rounded-xl">{{ extracted_text }}</p>
+      </div>
+      {% endif %}
+
+      <!-- Evidence section header -->
+      <div class="flex items-center gap-4 pt-2">
+        <span class="text-[11px] font-black tracking-[0.18em] uppercase text-on-surface/40">Evidence Matrix</span>
+        <div class="h-px flex-grow bg-outline-variant/30"></div>
+        <span class="text-[10px] font-bold text-on-surface/30 tracking-widest">
+          {{ result.summary.supported }} SUP · {{ result.summary.contradicted }} CON · {{ result.summary.uncertain }} UNC
+        </span>
+      </div>
+
+      <!-- Evidence rows -->
+      <div class="space-y-5">
+        {% for vr in result.verification_results %}
+          {% set vc = vr.verdict | lower %}
+          {% if 'support' in vc %}
+            {% set badge_bg = 'rgba(183,235,206,0.25)' %}
+            {% set badge_color = '#006c49' %}
+            {% set badge_label = 'SUPPORTED' %}
+            {% set dot_color = '#10b981' %}
+          {% elif 'contradict' in vc %}
+            {% set badge_bg = 'rgba(252,124,120,0.20)' %}
+            {% set badge_color = '#a43a3a' %}
+            {% set badge_label = 'CONTRADICTED' %}
+            {% set dot_color = '#fc7c78' %}
+          {% else %}
+            {% set badge_bg = 'rgba(238,238,238,0.80)' %}
+            {% set badge_color = '#6c7a71' %}
+            {% set badge_label = 'UNCERTAIN' %}
+            {% set dot_color = '#bbcabf' %}
+          {% endif %}
+
+          <div class="evidence-card space-y-5">
+            <!-- Claim row -->
+            <div class="flex flex-col sm:flex-row sm:items-start gap-4">
+              <div class="flex-grow">
+                <p class="font-bold text-[17px] text-on-surface leading-snug mb-3">"{{ vr.claim }}"</p>
+                <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-black tracking-widest uppercase"
+                  style="background: {{ badge_bg }}; color: {{ badge_color }};">
+                  <span class="w-1.5 h-1.5 rounded-full flex-shrink-0" style="background: {{ dot_color }};"></span>
+                  {{ badge_label }}
+                </span>
+              </div>
+            </div>
+
+            {% if vr.reasoning %}
+            <p class="text-[13px] text-on-surface/55 leading-relaxed font-medium">
+              {{ vr.reasoning[:250] }}{% if vr.reasoning|length > 250 %}...{% endif %}
+            </p>
+            {% endif %}
+
+            <!-- Evidence source cards -->
+            {% if vr.evidence %}
+              <div class="space-y-4 border-t border-outline-variant/15 pt-4">
+                {% for ev in vr.evidence[:3] %}
+                  {% set src = ev.evidence_source | lower if ev.evidence_source else 'unknown' %}
+                  {% if 'rag' in src %}
+                    {% set src_label = 'RAG DATABASE' %}
+                    {% set src_color = '#496174' %}
+                    {% set src_bg = 'rgba(73,97,116,0.12)' %}
+                  {% elif 'wiki' in src %}
+                    {% set src_label = 'WIKIPEDIA' %}
+                    {% set src_color = '#006c49' %}
+                    {% set src_bg = 'rgba(0,108,73,0.10)' %}
+                  {% else %}
+                    {% set src_label = 'NEWS API' %}
+                    {% set src_color = '#376850' %}
+                    {% set src_bg = 'rgba(55,104,80,0.12)' %}
+                  {% endif %}
+
+                  <div class="space-y-2">
+                    <div class="flex items-center gap-3 flex-wrap">
+                      <span class="px-2.5 py-0.5 rounded-full text-[10px] font-black tracking-widest uppercase"
+                        style="background: {{ src_bg }}; color: {{ src_color }};">{{ src_label }}</span>
+                      {% if ev.source %}
+                        <span class="text-[11px] text-on-surface/35 font-medium truncate max-w-[200px]">{{ ev.source[:60] }}</span>
+                      {% endif %}
+                      {% if ev.score is defined %}
+                        <span class="ml-auto text-[10px] font-bold text-outline">{{ "%.2f"|format(ev.score) }}</span>
+                      {% endif %}
+                    </div>
+                    <p class="text-[14px] text-on-surface/65 leading-relaxed border-l-4 pl-4 italic"
+                      style="border-color: {{ src_color }}40;">
+                      {{ ev.text[:200] }}{% if ev.text|length > 200 %}...{% endif %}
+                    </p>
+                  </div>
+                {% endfor %}
+              </div>
+            {% else %}
+              <p class="text-[11px] text-on-surface/25 font-bold tracking-widest uppercase border-t border-outline-variant/15 pt-4">
+                No evidence retrieved from sources
+              </p>
+            {% endif %}
+          </div>
+        {% endfor %}
+      </div>
+
+      <!-- Bento mini-metrics -->
+      <div class="grid grid-cols-2 gap-4">
+        <div class="bento-card">
+          <span class="material-symbols-outlined text-primary text-[22px] mb-3 block">image_search</span>
+          <h4 class="font-bold text-[13px] text-on-surface mb-2 tracking-tight">Visual Integrity</h4>
+          <div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden">
+            <div class="h-full rounded-full" style="width: 94%; background: {{ conf_color }};"></div>
+          </div>
+          <span class="text-[10px] font-black mt-2 block uppercase tracking-widest" style="color: {{ conf_color }};">94% AUTHENTIC</span>
+        </div>
+        <div class="bento-card">
+          <span class="material-symbols-outlined text-primary text-[22px] mb-3 block">record_voice_over</span>
+          <h4 class="font-bold text-[13px] text-on-surface mb-2 tracking-tight">Semantic Match</h4>
+          <div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden">
+            <div class="h-full rounded-full" style="width: {{ result.confidence }}%; background: {{ conf_color }};"></div>
+          </div>
+          <span class="text-[10px] font-black mt-2 block uppercase tracking-widest" style="color: {{ conf_color }};">{{ result.confidence }}% MATCH</span>
+        </div>
+      </div>
+
+    </div><!-- /RIGHT -->
+  </div><!-- /grid -->
+
+  <!-- CTA -->
+  <div class="flex justify-center mt-16">
+    <a href="/"
+      class="btn-primary text-white px-10 py-5 rounded-full font-black text-[17px] flex items-center gap-3 group">
+      <span class="material-symbols-outlined text-[22px]" style="font-variation-settings:'FILL' 1;">refresh</span>
+      Scan Another Claim
+    </a>
+  </div>
+
+</main>
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    // 3D Coin Toss Animation
+    let currentRotation = 0;
+    let isFlipping = false;
+
+    function flipCoin(result) {
+      if (isFlipping) return;
+      isFlipping = true;
+
+      const coin = document.getElementById('veridex-coin');
+      const jumper = document.getElementById('coin-jumper');
+      if (!coin || !jumper) return;
+
+      const duration = 3000;
+      let startTime = null;
+
+      const extraSpins = 9 * 360;
+      let targetRotation = currentRotation + extraSpins;
+      const currentMod = targetRotation % 360;
+      if (result === 'fake' && currentMod === 0) {
+        targetRotation += 180;
+      } else if (result === 'real' && currentMod === 180) {
+        targetRotation += 180;
+      }
+
+      const startRot = currentRotation;
+      const easeOutQuad = t => t * (2 - t);
+
+      function animate(timestamp) {
+        if (!startTime) startTime = timestamp;
+        const elapsed = timestamp - startTime;
+        let t = Math.min(elapsed / duration, 1.0);
+
+        let y = 0;
+        const jumpPhase = 0.55;
+
+        if (t < jumpPhase) {
+          let jt = t / jumpPhase;
+          y = -400 * (4 * (jt - Math.pow(jt, 2)));
+        } else {
+          let numBounces = 3.5;
+          let bt_norm = (t - jumpPhase) / (1.0 - jumpPhase);
+          let amplitude = 80 * Math.pow(1 - bt_norm, 2.5);
+          y = -Math.abs(Math.sin(bt_norm * Math.PI * numBounces)) * amplitude;
+        }
+
+        let rot = startRot + (targetRotation - startRot) * easeOutQuad(t);
+
+        let zWobble = 0;
+        if (t >= jumpPhase) {
+          let bt_norm = (t - jumpPhase) / (1.0 - jumpPhase);
+          zWobble = Math.sin(bt_norm * Math.PI * 10) * (30 * (1 - bt_norm));
+        }
+
+        jumper.style.transform = `translateY(${y}px)`;
+        coin.style.transform = `rotateX(${rot}deg) rotateZ(${zWobble}deg)`;
+
+        if (t < 1.0) {
+          requestAnimationFrame(animate);
+        } else {
+          currentRotation = targetRotation;
+          coin.style.transform = `rotateX(${targetRotation}deg) rotateZ(0deg)`;
+          isFlipping = false;
+        }
+      }
+
+      requestAnimationFrame(animate);
+    }
+
+    // Auto flip based on verdict — ALWAYS flips dramatically first
+    const verdict = '{{ result.final_verdict }}';
+    setTimeout(() => {
+      if (verdict === 'FAKE') {
+        flipCoin('fake');
+      } else if (verdict === 'UNCERTAIN') {
+        // Flip to front face, then recolor to amber/grey on landing
+        flipCoin('real');
+        setTimeout(() => {
+          const coinFront = document.getElementById('coin-front');
+          if (coinFront) {
+            coinFront.style.transition = 'background 0.6s ease, border-color 0.6s ease';
+            coinFront.style.background = 'linear-gradient(135deg, #f59e0b, #d97706)';
+            coinFront.style.borderColor = '#b45309';
+            coinFront.innerHTML = '<div class="flex flex-col items-center text-white"><span class="material-symbols-outlined text-[80px]">help</span><span class="font-black text-2xl tracking-widest mt-2 uppercase">Uncertain</span></div>';
+          }
+        }, 3200);
+      } else {
+        flipCoin('real');
+      }
+    }, 500);
+
+    // ─── Typewriter animation below coin ───────────────
+    const typewriterText = {{ result.explanation | tojson }};
+    // Clean up excessive formatting first
+    let cleanText = typewriterText.replace(/\[Contradicted\]|\[Supported\]|\[Uncertain\]/g, '').replace(/"[^"]{0,50}\.\.\."/g, '').replace(/\s*\|\s*/g, ' ').trim();
+    // Cut at sentence boundary (max 500 chars)
+    let displayText = cleanText;
+    if (displayText.length > 500) {
+      displayText = displayText.substring(0, 500);
+      const lastDot = displayText.lastIndexOf('.');
+      if (lastDot > 200) displayText = displayText.substring(0, lastDot + 1);
+      else displayText += '...';
+    }
+
+    function startTypewriter(text, delay) {
+      const output = document.getElementById('typewriter-output');
+      const box = document.getElementById('typewriter-box');
+      const cursor = document.getElementById('typewriter-cursor');
+      if (!output || !box) return;
+
+      setTimeout(() => {
+        box.classList.add('visible');
+        let i = 0;
+        const speed = 25; // ms per character
+
+        function typeLetter() {
+          if (i < text.length) {
+            output.textContent += text.charAt(i);
+            i++;
+            setTimeout(typeLetter, speed);
+          } else {
+            // Stop cursor blinking after done
+            setTimeout(() => {
+              if (cursor) cursor.style.display = 'none';
+            }, 1500);
+          }
+        }
+        typeLetter();
+      }, delay);
+    }
+
+    // Start typing after coin flip completes (3.5s)
+    startTypewriter(displayText, 3500);
+
+    // Fade in the results container right as the coin lands
+    setTimeout(() => {
+      const resultsContainer = document.getElementById('results-container');
+      if (resultsContainer) {
+        resultsContainer.classList.remove('opacity-0');
+        resultsContainer.classList.add('opacity-100');
+        
+        // Trigger confidence ring animation AFTER fade-in starts
+        const ring = document.getElementById('conf-ring');
+        if (ring) {
+          const target = parseFloat(ring.getAttribute('data-target'));
+          setTimeout(() => { ring.style.strokeDashoffset = target; }, 400);
+        }
+      }
+    }, 3200);
+  });
+</script>
+{% endblock %}

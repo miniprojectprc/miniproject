@@ -1,0 +1,60 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<main class="max-w-[1000px] mx-auto pt-[140px] pb-32 px-6 flex-1 w-full">
+  
+  <div class="mb-14 border-b border-outline-variant/15 pb-8">
+    <span class="text-[11px] font-black tracking-[0.2em] uppercase text-[#ff2800] block mb-2">ARCHIVE</span>
+    <h1 class="text-[2.2rem] font-black tracking-[-0.03em] text-on-surface leading-none">Forensic History</h1>
+    <p class="text-slate-500 mt-4 max-w-2xl font-medium">Review previously analyzed claims and their verification dossiers. This data is stored locally for your current session.</p>
+  </div>
+
+  <div class="space-y-4">
+    {% if history %}
+      {% for item in history %}
+        <a href="/dossier/{{ item.id }}" class="card-lift p-6 rounded-2xl flex flex-col md:flex-row gap-6 items-start justify-between border border-slate-100 block hover:border-slate-300 transition-colors">
+          
+          <div class="flex-1 space-y-3">
+            <div class="flex items-center gap-3">
+              <span class="text-[11px] font-bold tracking-widest text-slate-400 uppercase bg-slate-50 px-2 py-1 rounded-md">{{ item.id }}</span>
+              <span class="text-[11px] font-bold tracking-widest text-slate-400 uppercase">{{ item.timestamp }}</span>
+            </div>
+            
+            <h3 class="text-lg font-bold text-slate-800 leading-snug">"{{ item.claim }}"</h3>
+          </div>
+
+          <div class="flex flex-col items-end gap-2 shrink-0 md:w-48">
+            {% if item.verdict == 'REAL' %}
+              <div class="flex items-center gap-2 bg-emerald-50 text-emerald-700 px-4 py-2 rounded-xl w-full justify-center border border-emerald-100/50">
+                <span class="material-symbols-outlined text-emerald-600 text-[20px]">verified</span>
+                <span class="font-black tracking-widest uppercase text-sm">REAL ({{ item.confidence }}%)</span>
+              </div>
+            {% elif item.verdict == 'FAKE' %}
+              <div class="flex items-center gap-2 bg-red-50 text-red-700 px-4 py-2 rounded-xl w-full justify-center border border-red-100/50">
+                <span class="material-symbols-outlined text-red-600 text-[20px]">gpp_bad</span>
+                <span class="font-black tracking-widest uppercase text-sm">FAKE ({{ item.confidence }}%)</span>
+              </div>
+            {% else %}
+              <div class="flex items-center gap-2 bg-amber-50 text-amber-700 px-4 py-2 rounded-xl w-full justify-center border border-amber-100/50">
+                <span class="material-symbols-outlined text-amber-600 text-[20px]">help</span>
+                <span class="font-black tracking-widest uppercase text-xs">UNCERTAIN ({{ item.confidence }}%)</span>
+              </div>
+            {% endif %}
+          </div>
+          
+        </a>
+      {% endfor %}
+    {% else %}
+      <div class="text-center py-24 bg-slate-50 rounded-2xl border border-slate-100 border-dashed">
+        <span class="material-symbols-outlined text-[48px] text-slate-300 mb-4 block">history</span>
+        <h3 class="text-xl font-bold text-slate-700 mb-2">No History Found</h3>
+        <p class="text-slate-500 font-medium">Run a forensic scan to see it appear here.</p>
+        <a href="/" class="inline-block mt-6 bg-[#ff2800] text-white px-6 py-2 rounded-full font-bold text-sm shadow-[0_8px_15px_-3px_rgba(255,40,0,0.4)] hover:scale-[1.02] transition-all">
+          Analyze Claim
+        </a>
+      </div>
+    {% endif %}
+  </div>
+
+</main>
+{% endblock %}

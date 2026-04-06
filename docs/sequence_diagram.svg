@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" font-family="Arial, 'Helvetica Neue', sans-serif">
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#334155"/></marker>
+    <marker id="arr-ret" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#94A3B8"/></marker>
+  </defs>
+  <rect width="1200" height="800" fill="#FFFFFF"/>
+  <text x="600" y="30" font-size="20" font-weight="bold" fill="#0F172A" text-anchor="middle">VERIDEX — Sequence Diagram (Fact-Checking Pipeline)</text>
+
+  <!-- Lifeline Headers -->
+  <rect x="40" y="50" width="100" height="35" rx="4" fill="#E0F2FE" stroke="#0284C7" stroke-width="2"/>
+  <text x="90" y="73" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">User</text>
+
+  <rect x="185" y="50" width="100" height="35" rx="4" fill="#F1F5F9" stroke="#1E293B" stroke-width="2"/>
+  <text x="235" y="73" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">FlaskApp</text>
+
+  <rect x="345" y="50" width="110" height="35" rx="4" fill="#F1F5F9" stroke="#1E293B" stroke-width="2"/>
+  <text x="400" y="73" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">Controller</text>
+
+  <rect x="510" y="50" width="110" height="35" rx="4" fill="#FFF7ED" stroke="#EA580C" stroke-width="2"/>
+  <text x="565" y="73" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">ClaimAgent</text>
+
+  <rect x="675" y="50" width="120" height="35" rx="4" fill="#F0FDF4" stroke="#16A34A" stroke-width="2"/>
+  <text x="735" y="73" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">EvidenceAgent</text>
+
+  <rect x="845" y="50" width="120" height="35" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="2"/>
+  <text x="905" y="73" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">VerifyAgent</text>
+
+  <rect x="1020" y="50" width="120" height="35" rx="4" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
+  <text x="1080" y="73" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">DecisionAgent</text>
+
+  <!-- Lifelines (dashed vertical) -->
+  <line x1="90" y1="85" x2="90" y2="770" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="5,5"/>
+  <line x1="235" y1="85" x2="235" y2="770" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="5,5"/>
+  <line x1="400" y1="85" x2="400" y2="770" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="5,5"/>
+  <line x1="565" y1="85" x2="565" y2="770" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="5,5"/>
+  <line x1="735" y1="85" x2="735" y2="770" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="5,5"/>
+  <line x1="905" y1="85" x2="905" y2="770" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="5,5"/>
+  <line x1="1080" y1="85" x2="1080" y2="770" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="5,5"/>
+
+  <!-- Activation Bars -->
+  <rect x="86" y="110" width="8" height="640" fill="#94A3B8" opacity="0.3"/>
+  <rect x="231" y="120" width="8" height="610" fill="#94A3B8" opacity="0.3"/>
+  <rect x="396" y="160" width="8" height="540" fill="#94A3B8" opacity="0.3"/>
+  <rect x="561" y="200" width="8" height="100" fill="#EA580C" opacity="0.2"/>
+  <rect x="731" y="340" width="8" height="130" fill="#16A34A" opacity="0.2"/>
+  <rect x="901" y="510" width="8" height="100" fill="#E11D48" opacity="0.2"/>
+  <rect x="1076" y="640" width="8" height="60" fill="#7C3AED" opacity="0.2"/>
+
+  <!-- Fragment: alt (text vs image) -->
+  <rect x="60" y="105" width="230" height="45" rx="4" fill="none" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <text x="70" y="118" font-size="10" font-weight="bold" fill="#64748B">[alt] text or image</text>
+
+  <!-- 1. User → Flask: submit claim -->
+  <line x1="94" y1="130" x2="229" y2="130" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="162" y="124" font-size="11" fill="#0F172A" text-anchor="middle">POST /verify (text/image)</text>
+
+  <!-- 2. Flask → Controller: process_news() -->
+  <line x1="239" y1="170" x2="394" y2="170" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="316" y="164" font-size="11" fill="#0F172A" text-anchor="middle">process_news(text)</text>
+
+  <!-- 3. Controller → ClaimAgent: extract_claims() -->
+  <line x1="404" y1="210" x2="559" y2="210" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="480" y="204" font-size="11" fill="#0F172A" text-anchor="middle">extract_claims(text)</text>
+
+  <!-- 3a. ClaimAgent uses LLM -->
+  <rect x="515" y="230" width="100" height="22" rx="4" fill="#FFF7ED" stroke="#EA580C" stroke-width="1"/>
+  <text x="565" y="245" font-size="10" fill="#EA580C" text-anchor="middle">call_llm(prompt)</text>
+
+  <!-- 3b. Return claims -->
+  <line x1="559" y1="270" x2="404" y2="270" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arr-ret)"/>
+  <text x="480" y="264" font-size="11" fill="#64748B" text-anchor="middle">List[claims]</text>
+
+  <!-- Loop fragment -->
+  <rect x="370" y="300" width="770" height="380" rx="6" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <rect x="370" y="300" width="105" height="22" rx="4" fill="#F1F5F9" stroke="#334155" stroke-width="1"/>
+  <text x="422" y="315" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle">loop [per claim]</text>
+
+  <!-- 4. Controller → EvidenceAgent: retrieve_evidence() -->
+  <line x1="404" y1="350" x2="729" y2="350" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="565" y="344" font-size="11" fill="#0F172A" text-anchor="middle">retrieve_evidence(claim)</text>
+
+  <!-- 4a. EvidenceAgent parallel -->
+  <rect x="685" y="370" width="100" height="22" rx="4" fill="#F0FDF4" stroke="#16A34A" stroke-width="1"/>
+  <text x="735" y="385" font-size="10" fill="#16A34A" text-anchor="middle">RAG + Wiki + News</text>
+
+  <!-- 4b. EvidenceAgent embeds -->
+  <rect x="685" y="400" width="100" height="22" rx="4" fill="#F0FDF4" stroke="#16A34A" stroke-width="1"/>
+  <text x="735" y="415" font-size="10" fill="#16A34A" text-anchor="middle">embed(claim)</text>
+
+  <!-- 4c. Return evidence -->
+  <line x1="729" y1="440" x2="404" y2="440" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arr-ret)"/>
+  <text x="565" y="434" font-size="11" fill="#64748B" text-anchor="middle">List[evidence]</text>
+
+  <!-- 5. Controller → VerifyAgent: debate_verify() -->
+  <line x1="404" y1="520" x2="899" y2="520" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="650" y="514" font-size="11" fill="#0F172A" text-anchor="middle">debate_verify(claim, evidence)</text>
+
+  <!-- 5a. VerifyAgent internal -->
+  <rect x="855" y="540" width="100" height="22" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="1"/>
+  <text x="905" y="555" font-size="10" fill="#E11D48" text-anchor="middle">Advocate + Skeptic</text>
+
+  <rect x="855" y="565" width="100" height="22" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="1"/>
+  <text x="905" y="580" font-size="10" fill="#E11D48" text-anchor="middle">_safety_net()</text>
+
+  <!-- 5b. Return verdict -->
+  <line x1="899" y1="600" x2="404" y2="600" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arr-ret)"/>
+  <text x="650" y="594" font-size="11" fill="#64748B" text-anchor="middle">{verdict, reasoning}</text>
+
+  <!-- End loop, 6. Controller → DecisionAgent -->
+  <line x1="404" y1="650" x2="1074" y2="650" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="740" y="644" font-size="11" fill="#0F172A" text-anchor="middle">make_final_decision(all_results)</text>
+
+  <!-- 6a. DecisionAgent internal -->
+  <rect x="1030" y="665" width="100" height="22" rx="4" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1"/>
+  <text x="1080" y="680" font-size="10" fill="#7C3AED" text-anchor="middle">majority vote</text>
+
+  <!-- 6b. Return -->
+  <line x1="1074" y1="700" x2="404" y2="700" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arr-ret)"/>
+  <text x="740" y="694" font-size="11" fill="#64748B" text-anchor="middle">{final_verdict, confidence, explanation}</text>
+
+  <!-- 7. Controller → Flask → User -->
+  <line x1="394" y1="720" x2="239" y2="720" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arr-ret)"/>
+  <text x="316" y="714" font-size="11" fill="#64748B" text-anchor="middle">result dict</text>
+
+  <line x1="229" y1="745" x2="94" y2="745" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arr-ret)"/>
+  <text x="162" y="739" font-size="11" fill="#64748B" text-anchor="middle">HTML response</text>
+</svg>

@@ -1,0 +1,26 @@
+# ── Docker Compose for VERIDEX ───────────────────────────────────
+# Usage: docker-compose up --build
+# Then visit: http://localhost:5000
+
+version: "3.8"
+
+services:
+  veridex:
+    build: .
+    container_name: veridex-app
+    ports:
+      - "5000:5000"
+    env_file:
+      - .env
+    environment:
+      - FLASK_ENV=production
+    volumes:
+      - ./data:/app/data        # Persist RAG data
+      - ./rag:/app/rag          # Persist FAISS index
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import requests; requests.get('http://localhost:5000/')"]
+      interval: 30s
+      timeout: 10s
+      start_period: 90s
+      retries: 3

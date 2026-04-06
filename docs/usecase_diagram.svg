@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 800" font-family="Arial, 'Helvetica Neue', sans-serif">
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#64748B"/></marker>
+  </defs>
+  <!-- Background -->
+  <rect width="1100" height="800" fill="#FFFFFF"/>
+
+  <!-- Title -->
+  <text x="550" y="40" font-size="20" font-weight="bold" fill="#0F172A" text-anchor="middle">VERIDEX — Use Case Diagram</text>
+
+  <!-- System Boundary -->
+  <rect x="250" y="60" width="480" height="700" rx="16" fill="#F8FAFC" stroke="#1E293B" stroke-width="2"/>
+  <text x="490" y="90" font-size="16" font-weight="bold" fill="#1E293B" text-anchor="middle">VERIDEX Fact-Checking System</text>
+
+  <!-- Actor: End User (Left, Y=250) -->
+  <line x1="100" y1="210" x2="100" y2="250" stroke="#0F172A" stroke-width="2"/>
+  <circle cx="100" cy="195" r="16" fill="none" stroke="#0F172A" stroke-width="2"/>
+  <line x1="75" y1="225" x2="125" y2="225" stroke="#0F172A" stroke-width="2"/>
+  <line x1="100" y1="250" x2="80" y2="280" stroke="#0F172A" stroke-width="2"/>
+  <line x1="100" y1="250" x2="120" y2="280" stroke="#0F172A" stroke-width="2"/>
+  <text x="100" y="300" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">End User</text>
+
+  <!-- Actor: Admin (Left, Y=650) -->
+  <line x1="100" y1="610" x2="100" y2="650" stroke="#0F172A" stroke-width="2"/>
+  <circle cx="100" cy="595" r="16" fill="none" stroke="#0F172A" stroke-width="2"/>
+  <line x1="75" y1="625" x2="125" y2="625" stroke="#0F172A" stroke-width="2"/>
+  <line x1="100" y1="650" x2="80" y2="680" stroke="#0F172A" stroke-width="2"/>
+  <line x1="100" y1="650" x2="120" y2="680" stroke="#0F172A" stroke-width="2"/>
+  <text x="100" y="700" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">Administrator</text>
+
+  <!-- Actor: External APIs (Right, Y=400) -->
+  <rect x="850" y="380" width="140" height="50" rx="6" fill="#F1F5F9" stroke="#475569" stroke-width="2"/>
+  <text x="920" y="402" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">External APIs</text>
+  <text x="920" y="418" font-size="10" fill="#64748B" text-anchor="middle">(Wiki / News / Groq)</text>
+
+  <!-- Use Cases -->
+  <!-- UC1: Text -->
+  <ellipse cx="490" cy="140" rx="140" ry="30" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.5"/>
+  <text x="490" y="145" font-size="13" fill="#0F172A" text-anchor="middle">Submit Text Claim</text>
+
+  <!-- UC2: Image -->
+  <ellipse cx="490" cy="220" rx="140" ry="30" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.5"/>
+  <text x="490" y="225" font-size="13" fill="#0F172A" text-anchor="middle">Upload Image for OCR</text>
+
+  <!-- UC3: Extract -->
+  <ellipse cx="490" cy="300" rx="140" ry="30" fill="#FFF7ED" stroke="#EA580C" stroke-width="1.5"/>
+  <text x="490" y="305" font-size="13" fill="#0F172A" text-anchor="middle">Extract Claims (LLM)</text>
+
+  <!-- UC4: Retrieve -->
+  <ellipse cx="490" cy="380" rx="140" ry="30" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="490" y="385" font-size="13" fill="#0F172A" text-anchor="middle">Retrieve Evidence (RAG/Web)</text>
+
+  <!-- UC5: Verify -->
+  <ellipse cx="490" cy="460" rx="140" ry="30" fill="#FFF1F2" stroke="#E11D48" stroke-width="1.5"/>
+  <text x="490" y="465" font-size="13" fill="#0F172A" text-anchor="middle">Debate Verification (D2D)</text>
+
+  <!-- UC6: Decision -->
+  <ellipse cx="490" cy="540" rx="140" ry="30" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.5"/>
+  <text x="490" y="545" font-size="13" fill="#0F172A" text-anchor="middle">Generate Final Verdict</text>
+
+  <!-- UC7: View Results -->
+  <ellipse cx="490" cy="620" rx="140" ry="30" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.5"/>
+  <text x="490" y="625" font-size="13" fill="#0F172A" text-anchor="middle">View Results / Report</text>
+
+  <!-- UC8: Manage RAG -->
+  <ellipse cx="490" cy="700" rx="140" ry="30" fill="#F1F5F9" stroke="#475569" stroke-width="1.5"/>
+  <text x="490" y="705" font-size="13" fill="#0F172A" text-anchor="middle">Manage RAG Database</text>
+
+  <!-- Associations (User -> UC1, UC2, UC7) -->
+  <!-- User connection point: x=140, y=240 -->
+  <path d="M 140 240 L 200 240 L 200 140 L 350 140" fill="none" stroke="#1E293B" stroke-width="2"/>
+  <path d="M 140 240 L 200 240 L 200 220 L 350 220" fill="none" stroke="#1E293B" stroke-width="2"/>
+  <path d="M 140 240 L 200 240 L 200 620 L 350 620" fill="none" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Associations (Admin -> UC8) -->
+  <!-- Admin connection point: x=140, y=650 -->
+  <path d="M 140 650 L 200 650 L 200 700 L 350 700" fill="none" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Associations (External APIs -> UC3, UC4, UC5) -->
+  <!-- API connection point: x=850, y=405 -->
+  <path d="M 850 405 L 790 405 L 790 300 L 630 300" fill="none" stroke="#475569" stroke-width="2"/>
+  <path d="M 850 405 L 790 405 L 790 380 L 630 380" fill="none" stroke="#475569" stroke-width="2"/>
+  <path d="M 850 405 L 790 405 L 790 460 L 630 460" fill="none" stroke="#475569" stroke-width="2"/>
+
+
+  <!-- Include Relationships (Vertical down center) -->
+  <path d="M 460 170 L 460 270" fill="none" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#arr)"/>
+  <text x="445" y="210" font-size="10" fill="#64748B" transform="rotate(-90 445 210)">«include»</text>
+
+  <path d="M 520 250 L 520 270" fill="none" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#arr)"/>
+  <text x="545" y="265" font-size="10" fill="#64748B">«include»</text>
+
+  <path d="M 490 330 L 490 350" fill="none" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#arr)"/>
+  <text x="515" y="345" font-size="10" fill="#64748B">«include»</text>
+
+  <path d="M 490 410 L 490 430" fill="none" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#arr)"/>
+  <text x="515" y="425" font-size="10" fill="#64748B">«include»</text>
+
+  <path d="M 490 490 L 490 510" fill="none" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#arr)"/>
+  <text x="515" y="505" font-size="10" fill="#64748B">«include»</text>
+
+  <path d="M 490 570 L 490 590" fill="none" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#arr)"/>
+  <text x="515" y="585" font-size="10" fill="#64748B">«include»</text>
+
+</svg>
